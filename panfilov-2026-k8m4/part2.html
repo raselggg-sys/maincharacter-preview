@@ -505,14 +505,255 @@
   }
   .btn-back-foot:hover { background: rgba(246, 241, 231, 0.1); }
 
+  /* DOCUMENTARY VISUALS, CALLOUT, VOLGA MAP & LIGHTBOX (v2.2) */
+  .callout-gold {
+    background: linear-gradient(145deg, #FBF4E4 0%, #F3E6CC 100%);
+    border: 1px solid #D8C39E;
+    border-left: 4px solid var(--amber);
+    border-radius: 12px;
+    padding: 24px 26px;
+  }
+  .callout-gold h4 {
+    font-family: var(--serif);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 12px;
+    color: var(--ink);
+  }
+  .callout-gold p { font-size: 14.5px; line-height: 1.66; color: var(--ink-soft); }
+
+  .triad-thumb {
+    height: 122px;
+    margin: -18px -18px 14px;
+    border-radius: 11px 11px 0 0;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 1px solid rgba(246, 241, 231, 0.12);
+    background: #100F0E;
+  }
+  .triad-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: sepia(0.14) contrast(1.04) brightness(0.88);
+    transition: transform 0.35s ease;
+  }
+  .triad-card:hover .triad-thumb img { transform: scale(1.04); }
+
+  .photo-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 26px 0; }
+  .photo-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 26px 0; }
+
+  .arch-fig {
+    margin: 0;
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 26px rgba(28, 25, 23, 0.06);
+    cursor: zoom-in;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .arch-fig:hover { transform: translateY(-2px); border-color: rgba(158, 82, 51, 0.45); }
+  .arch-img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #E8DFCF;
+  }
+  .arch-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+  .arch-fig:hover .arch-img-wrap img { transform: scale(1.03); }
+  .arch-img-wrap.contain img { object-fit: contain; padding: 8px; background: #EFE6D5; }
+  .arch-year {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(21, 20, 19, 0.78);
+    color: #FAF6EE;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+  }
+  .arch-cap {
+    padding: 13px 15px 14px;
+    font-size: 13px;
+    line-height: 1.52;
+    color: var(--ink-soft);
+  }
+  .arch-cap strong {
+    color: var(--ink);
+    display: block;
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 3px;
+    line-height: 1.22;
+  }
+  .arch-src { display: block; margin-top: 6px; font-size: 11px; color: var(--ink-muted); }
+
+  .memory-split {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  .memory-stack { display: grid; grid-template-columns: 1fr; gap: 10px; }
+
+  .volga-map-card {
+    background: #FBF7EE;
+    border: 1px solid #D7C7AC;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 22px 0 24px;
+    box-shadow: 0 10px 26px rgba(28, 25, 23, 0.05);
+  }
+  .volga-map-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .volga-map-head h3 {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0;
+    color: var(--ink);
+  }
+  .volga-map-card svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .volga-map-note { font-size: 12px; color: var(--ink-muted); margin: 10px 0 0; }
+
+  .award-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    align-items: center;
+  }
+  .award-badge {
+    width: 104px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(49, 91, 72, 0.25);
+    border-radius: 10px;
+    padding: 10px 8px;
+    cursor: zoom-in;
+  }
+  .award-badge img { width: 64px; height: auto; display: block; margin: 0 auto 6px; }
+  .award-badge span { display: block; font-size: 10.5px; line-height: 1.3; color: var(--sage); font-weight: 600; }
+
+  .surv-plate {
+    margin-top: 22px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(246, 241, 231, 0.16);
+    background: #100F0E;
+    cursor: zoom-in;
+  }
+  .surv-plate img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.06) brightness(0.92);
+  }
+  .surv-plate-cap {
+    padding: 10px 14px;
+    font-size: 12px;
+    color: rgba(246, 241, 231, 0.72);
+    border-top: 1px solid rgba(246, 241, 231, 0.1);
+  }
+
+  .life-media {
+    margin: -28px -24px 20px;
+    border-radius: 13px 13px 0 0;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+    background: #141414;
+    position: relative;
+    cursor: zoom-in;
+  }
+  .life-media img { width: 100%; height: 210px; object-fit: cover; display: block; }
+  .life-media-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: #E2D8C7;
+  }
+  .life-media-split img { height: 210px; }
+  .life-media-cap {
+    padding: 8px 14px;
+    font-size: 11.5px;
+    color: rgba(242, 244, 246, 0.74);
+    background: rgba(16, 17, 19, 0.88);
+  }
+  .life-card:not(.north) .life-media-cap {
+    background: #EFE7D8;
+    color: var(--ink-soft);
+  }
+
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    background: rgba(15, 14, 13, 0.93);
+    backdrop-filter: blur(8px);
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox-inner { max-width: 900px; width: 100%; text-align: center; position: relative; }
+  .lightbox-inner img {
+    max-width: 100%;
+    max-height: 78vh;
+    border-radius: 10px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    background: #1C1917;
+  }
+  .lightbox-title { font-family: var(--serif); font-size: 24px; color: #FAF6EE; margin: 14px 0 4px; }
+  .lightbox-cap { font-size: 13px; color: rgba(246, 241, 231, 0.72); margin: 0; }
+  .lightbox-close {
+    position: fixed;
+    top: 18px;
+    right: 22px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(246, 241, 231, 0.28);
+    background: rgba(21, 20, 19, 0.8);
+    color: #FAF6EE;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lightbox-close:hover { background: var(--copper); border-color: var(--copper); }
+
   @media (max-width: 780px) {
     .hero { padding: 42px 0 54px; }
-    .hero-triad, .story-grid-2, .story-grid-3, .life-grid, .keys-grid { grid-template-columns: 1fr; }
+    .hero-triad, .story-grid-2, .story-grid-3, .life-grid, .keys-grid,
+    .photo-grid-2, .photo-grid-3, .memory-split, .award-row { grid-template-columns: 1fr; }
     section.act { padding: 52px 0; }
     .surv-numbers { grid-template-columns: 1fr; gap: 10px; }
     .surv-arrow { transform: rotate(90deg); }
     .reg-item { grid-template-columns: 1fr; }
-    .artifact-paper, .lineage-panel, .survival-box { padding: 22px 18px; }
+    .artifact-paper, .lineage-panel, .survival-box, .callout-gold { padding: 22px 18px; }
+    .award-badge { margin: 0 auto; }
   }
 </style>
 </head>
@@ -547,16 +788,19 @@
 
     <div class="hero-triad">
       <a href="#belovodskoe" class="triad-card">
+        <div class="triad-thumb"><img src="./assets/alatoo_peaks.jpg" alt="Сніжні вершини Ала-Тоо над долиною Біловодського"></div>
         <div class="triad-tag">Акт I · Мамина лінія</div>
         <h3>Біловодське (1868) і Григорій Ларіонович</h3>
         <p>Чому три п’ятих киргизького села складали українці та яка родина Бібікових знайшлася в списках старожилів.</p>
       </a>
       <a href="#volga" class="triad-card amber">
+        <div class="triad-thumb"><img src="./assets/kozmodemyansk_wharf_1900.jpg" alt="Волзька пристань і баржі біля Троїцького Посаду і Козьмодем’янська, ~1900"></div>
         <div class="triad-tag">Акт II · Татова лінія</div>
         <h3>«Золота Орда» &rarr; с. Арда й 13 сіл Волги</h3>
-        <p>Три реальні розгадки зниклого села біля Новочебоксарська і Панфілови 1905–1914 років просто на місці.</p>
+        <p>Три реальні розгадки зниклого села біля Новочебоксарська, баржовласники Панфілови і затоплені Коротні та Отари.</p>
       </a>
       <a href="#murakhovskyi" class="triad-card sage">
+        <div class="triad-thumb"><img src="./assets/chervona_zirka_mine.jpg" alt="Шахта Червона Зірка в Чистяковому (Торез)"></div>
         <div class="triad-tag">Акт III · Рід Тимофія</div>
         <h3>Мураховські: 1736 &rarr; Чистякове &rarr; Донецьк</h3>
         <p>Єдиний Мураховський у Чистяковому, козацька слобода, 40-см шахти й диво виживання 1941–1943.</p>
@@ -615,14 +859,61 @@
       </div>
     </div>
 
+    <div class="photo-grid-2">
+      <figure class="arch-fig" data-lightbox data-src="./assets/belovodskoe_church_1991.jpg" data-title="Свято-Михайлівський арчевий храм у с. Біловодське" data-cap="Побудований 1894 року з гірської арчі після руйнівного землетрусу 1885 р. Зберігся досі.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">1894 / 1991</span>
+          <img src="./assets/belovodskoe_church_1991.jpg" loading="lazy" alt="Дерев’яна церква Архістратига Михаїла в селі Біловодське">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Арчевий храм у рідному селі мами</strong>
+          Той самий дерев’яний Свято-Михайлівський храм Біловодського, для якого старожили возили арчу волами за 250 верст.
+          <span class="arch-src">Архівне фото 1991 р. &middot; PastVu #1378141</span>
+        </figcaption>
+      </figure>
+
+      <figure class="arch-fig" data-lightbox data-src="./assets/chu_valley_1910.jpg" data-title="Переселенське селище біля Біловодського, 1910 р." data-cap="Білена саманна стіна під очеретяним дахом — точнісінько як описували Біловодське в нарисі 1901 року.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">1910</span>
+          <img src="./assets/chu_valley_1910.jpg" loading="lazy" alt="Переселенське селище на 4-й Чуйській ділянці біля Біловодського, 1910 р.">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Білені стіни й очеретяні дахи Чуйської долини</strong>
+          4-та Чуйська дільниця поруч із Біловодським у 1910 році: та сама українська хата-мазанка просто біля гір.
+          <span class="arch-src">Архівне фото 1910 р. &middot; PastVu #1372397</span>
+        </figcaption>
+      </figure>
+    </div>
+
     <div class="callout-gold" style="margin-top:26px;">
-      <h4>Живий спогад Лариси &middot; Те саме одне літо в дідовому саду</h4>
-      <p style="margin-bottom:10px;">
-        Колись у Біловодському стояв дідів сад із величезними яблуками й гарячим солодким урюком, а прямо через подвір’я та сад протікав великий <strong>арик</strong> — стрімкий гірський потік чистої води. Мала Лара ловила в ньому крихітних рибок і вужів-<em>«шахматок»</em> (водяний вуж <em>Natrix tessellata</em> із шаховим візерунком на спині — цілком неотруйний сусід киргизьких ариків).
-      </p>
-      <p style="margin-bottom:0;">
-        Поруч виблискували будні справжньої старожильської садиби: запальний дід майже щодня влаштовував гонитву за курками, щоб пустити котрусь на наваристий бульйон, а старший брат Юра потайки куштував місцевий насвай і отримував перші дворові уроки. Справжня жива деталь Киргизстану, яку не вичитаєш у жодному реєстрі &mdash; лише з голосу родини.
-      </p>
+      <div class="memory-split">
+        <div>
+          <h4>Живий спогад Лариси &middot; Те саме одне літо в дідовому саду</h4>
+          <p style="margin-bottom:10px;">
+            Колись у Біловодському стояв дідів сад із величезними яблуками й гарячим солодким урюком, а прямо через подвір’я та сад протікав великий <strong>арик</strong> — стрімкий гірський потік чистої води. Мала Лара ловила в ньому крихітних рибок і вужів-<em>«шахматок»</em> (водяний вуж <em>Natrix tessellata</em> із шаховим візерунком на спині — цілком неотруйний сусід киргизьких ариків).
+          </p>
+          <p style="margin-bottom:0;">
+            Поруч виблискували будні справжньої старожильської садиби: запальний дід майже щодня влаштовував гонитву за курками, щоб пустити котрусь на наваристий бульйон, а старший брат Юра потайки куштував місцевий насвай і отримував перші дворові уроки. Справжня жива деталь Киргизстану, яку не вичитаєш у жодному реєстрі &mdash; лише з голосу родини.
+          </p>
+        </div>
+        <div class="memory-stack">
+          <figure class="arch-fig" data-lightbox data-src="./assets/alatoo_peaks.jpg" data-title="Сніжні вершини Ала-Тоо над долиною" data-cap="Льодовики Тянь-Шаню за кілька кілометрів від Біловодського, звідки текла вода в арики.">
+            <div class="arch-img-wrap" style="aspect-ratio:16/9;">
+              <span class="arch-year">Тянь-Шань</span>
+              <img src="./assets/alatoo_peaks.jpg" loading="lazy" alt="Сніжні вершини Ала-Тоо, Киргизстан">
+            </div>
+          </figure>
+          <figure class="arch-fig" data-lightbox data-src="./assets/shakhmatka_snake.jpg" data-title="Водяний вуж-«шахматка» (Natrix tessellata)" data-cap="Саме такий неотруйний водяний вуж із клітинчастим візерунком водиться в теплих проточних ариках.">
+            <div class="arch-img-wrap" style="aspect-ratio:16/9;">
+              <span class="arch-year">«Шахматка»</span>
+              <img src="./assets/shakhmatka_snake.jpg" loading="lazy" alt="Водяний вуж-шахматка Natrix tessellata у воді">
+            </div>
+            <figcaption class="arch-cap" style="padding:9px 12px; font-size:12px;">
+              Той самий водяний вуж-«шахматка» (<em>Natrix tessellata</em>) із гірських ариків
+            </figcaption>
+          </figure>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -635,6 +926,95 @@
     <p class="lead">
       Ти згадала фразу з сімейних розмов: <em>«Батько був із Поволжя, село називалося Золота Орда, потім його знищили, а рідня жила в Новочебоксарську»</em>. Ми перевірили всі реєстри зниклих і затоплених сіл Поволжя: буквального села «Золота Орда» на картах не існувало — натомість знайшлися <strong>три абсолютно реальні варіанти</strong>, і перший із них вражає точністю.
     </p>
+
+    <div class="volga-map-card">
+      <div class="volga-map-head">
+        <h3>Карта вузла Панфілових на Волзі &middot; 50 км вище Новочебоксарська</h3>
+        <span style="font-size:12px; color:var(--ink-muted);">Схема течії, затопленої зони й архівних сіл</span>
+      </div>
+      <svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема волзького вузла Панфілових: Троїцький Посад, Коротні, Арда, Отари та Новочебоксарськ">
+        <defs>
+          <linearGradient id="bgParch" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F7F0E2"/>
+            <stop offset="100%" stop-color="#EFE4CF"/>
+          </linearGradient>
+          <linearGradient id="volgaWater" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#C8DAE2"/>
+            <stop offset="55%" stop-color="#B1CBD8"/>
+            <stop offset="100%" stop-color="#96B8C9"/>
+          </linearGradient>
+        </defs>
+        <rect width="820" height="300" rx="8" fill="url(#bgParch)"/>
+        <!-- Subtle grid lines -->
+        <g stroke="#DDD0B8" stroke-width="0.7" opacity="0.65">
+          <line x1="0" y1="75" x2="820" y2="75"/>
+          <line x1="0" y1="150" x2="820" y2="150"/>
+          <line x1="0" y1="225" x2="820" y2="225"/>
+          <line x1="205" y1="0" x2="205" y2="300"/>
+          <line x1="410" y1="0" x2="410" y2="300"/>
+          <line x1="615" y1="0" x2="615" y2="300"/>
+        </g>
+
+        <!-- Flooded reservoir halo -->
+        <path d="M 90,115 C 210,85 330,82 470,110 C 570,130 620,135 670,132 L 670,210 C 600,208 510,202 410,192 C 290,180 185,180 90,175 Z" fill="#D5E3E8" opacity="0.48"/>
+        <!-- Main Volga river flow -->
+        <path d="M 10,148 C 120,130 220,118 350,135 C 470,150 565,168 672,168 L 810,170" fill="none" stroke="url(#volgaWater)" stroke-width="34" stroke-linecap="round"/>
+        <path d="M 10,148 C 120,130 220,118 350,135 C 470,150 565,168 672,168 L 810,170" fill="none" stroke="#80A5B7" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.8"/>
+
+        <!-- Tributary Arda river -->
+        <path d="M 328,22 Q 332,68 352,126" fill="none" stroke="#AEC7D4" stroke-width="6" stroke-linecap="round"/>
+        <text x="342" y="34" font-family="Onest, sans-serif" font-size="10.5" fill="#5D7886">р. Арда</text>
+
+        <!-- Distance span indicator -->
+        <line x1="168" y1="266" x2="668" y2="266" stroke="#9E5233" stroke-width="1.4" stroke-dasharray="4 4"/>
+        <circle cx="168" cy="266" r="3" fill="#9E5233"/>
+        <circle cx="668" cy="266" r="3" fill="#9E5233"/>
+        <rect x="332" y="254" width="172" height="22" rx="11" fill="#FBF7EE" stroke="#D5C3A3"/>
+        <text x="418" y="269" text-anchor="middle" font-family="Onest, sans-serif" font-size="11" font-weight="600" fill="#9E5233">~50 км вгору по Волзі</text>
+
+        <!-- Cheboksary HPP Dam -->
+        <line x1="668" y1="138" x2="668" y2="202" stroke="#1C1917" stroke-width="4.5" stroke-linecap="round"/>
+        <rect x="652" y="206" width="142" height="44" rx="8" fill="#1C1917"/>
+        <text x="723" y="224" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="16" font-weight="600" fill="#FAF6EE">Новочебоксарськ</text>
+        <text x="723" y="240" text-anchor="middle" font-family="Onest, sans-serif" font-size="10" fill="#DFC69B">Чебоксарська ГЕС · 13 сіл</text>
+
+        <!-- Shordan 13 villages cluster -->
+        <circle cx="715" cy="112" r="5" fill="#A1672A"/>
+        <text x="715" y="98" text-anchor="middle" font-family="Onest, sans-serif" font-size="11" font-weight="600" fill="#744618">Знесені села «Шордан»</text>
+        <text x="715" y="84" text-anchor="middle" font-family="Onest, sans-serif" font-size="10" fill="#6B6258">(Яндашево, Ольдеєво, 1960–77)</text>
+
+        <!-- Submerged Korotni -->
+        <circle cx="182" cy="106" r="10" fill="rgba(49,91,72,0.14)" stroke="#315B48" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <circle cx="182" cy="106" r="4" fill="#315B48"/>
+        <text x="182" y="76" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="17" font-weight="600" fill="#1C1917">с. Коротні (затопл. 1982)</text>
+        <text x="182" y="91" text-anchor="middle" font-family="Onest, sans-serif" font-size="10" fill="#315B48">Іван Панфілов (1898) · І. П. (1905)</text>
+
+        <!-- Arda + Submerged Otary -->
+        <circle cx="328" cy="58" r="5.5" fill="#9E5233"/>
+        <text x="275" y="54" text-anchor="end" font-family="Cormorant Garamond, Georgia, serif" font-size="17" font-weight="600" fill="#9E5233">с. Арда («Орда»)</text>
+
+        <circle cx="422" cy="112" r="10" fill="rgba(158,82,51,0.14)" stroke="#9E5233" stroke-width="1.6" stroke-dasharray="3 2"/>
+        <circle cx="422" cy="112" r="4" fill="#9E5233"/>
+        <text x="438" y="88" font-family="Cormorant Garamond, Georgia, serif" font-size="17" font-weight="600" fill="#1C1917">с. Отари (затопл. 1980)</text>
+        <text x="438" y="102" text-anchor="middle" font-family="Onest, sans-serif" font-size="10" fill="#9E5233">Іван Іполитович Панфілов (1914)</text>
+
+        <!-- Troitsky Posad (Right bank) -->
+        <circle cx="168" cy="186" r="7" fill="#9E5233" stroke="#FAF6EE" stroke-width="2"/>
+        <text x="176" y="210" font-family="Cormorant Garamond, Georgia, serif" font-size="18.5" font-weight="600" fill="#1C1917">с. Троїцький Посад</text>
+        <text x="176" y="226" font-family="Onest, sans-serif" font-size="10.5" fill="#524C46">баржовласник Петро Панфілов</text>
+        <text x="176" y="240" font-family="Onest, sans-serif" font-size="10.5" fill="#524C46">міський староста Павло Панфілов</text>
+
+        <!-- Kozmodemyansk -->
+        <circle cx="72" cy="196" r="5" fill="#524C46"/>
+        <text x="72" y="216" text-anchor="middle" font-family="Onest, sans-serif" font-size="11" font-weight="600" fill="#524C46">Козьмодем’янськ</text>
+
+        <!-- Compass/River label -->
+        <text x="498" y="156" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="16" fill="#46687A" letter-spacing="0.16em">р. ВОЛГА &rarr;</text>
+      </svg>
+      <p class="volga-map-note">
+        Пунктирні кола — села <strong>Ардинської волості</strong>, затоплені після підняття Чебоксарського водосховища у 1980–1982 роках; їхніх мешканців переселяли в Чебоксари та <strong>Новочебоксарськ</strong>.
+      </p>
+    </div>
 
     <article class="variant-card top-match">
       <div class="variant-head">
@@ -704,6 +1084,44 @@
       </p>
     </div>
 
+    <div class="photo-grid-3">
+      <figure class="arch-fig" data-lightbox data-src="./assets/kozmodemyansk_wharf_1900.jpg" data-title="Волзька пристань навпроти Коротнів (~1900 р.)" data-cap="Дерев’яні волзькі судна й баржі на рубежі XIX–XX ст. — саме тут працювали люди баржовласника Петра Панфілова з Троїцького Посаду.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">~1900</span>
+          <img src="./assets/kozmodemyansk_wharf_1900.jpg" loading="lazy" alt="Волзька пристань біля Козьмодем’янська і Троїцького Посаду, ~1900 р.">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Пристань і волзькі судна</strong>
+          Той самий берег навпроти затоплених Коротнів і поруч із Троїцьким Посадом на межі століть.
+          <span class="arch-src">Архівна листівка ~1900 р. &middot; PastVu #579973</span>
+        </figcaption>
+      </figure>
+
+      <figure class="arch-fig" data-lightbox data-src="./assets/kozmodemyansk_timber_1895.jpg" data-title="Лісовий ярмарок на Волзі, 1895 р. (фото М. Дмитрієва)" data-cap="Верхнє Поволжя було головним вузлом сплаву й баржового судноплавства — поруч будували судна на десятки тисяч пудів.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">1895</span>
+          <img src="./assets/kozmodemyansk_timber_1895.jpg" loading="lazy" alt="Лісовий ярмарок і судна на Волзі, 1895 р.">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Волзькі баржі й плоти на переправі</strong>
+          Кадр великого літописця Волги М. П. Дмитрієва поруч із Троїцьким Посадом і Козьмодем’янськом.
+          <span class="arch-src">Фото 1895 р. &middot; PastVu #581019</span>
+        </figcaption>
+      </figure>
+
+      <figure class="arch-fig" data-lightbox data-src="./assets/cheboksary_ges_1978.jpg" data-title="Будівництво Чебоксарської ГЕС (1978 р.)" data-cap="Саме ця плотина в Новочебоксарську підняла воду в 1980–1982 рр., затопивши с. Отари й с. Коротні Ардинської волості.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">1978</span>
+          <img src="./assets/cheboksary_ges_1978.jpg" loading="lazy" alt="Будівництво Чебоксарської ГЕС біля Новочебоксарська, 1978 р.">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Гребля, що накрила старі села</strong>
+          Будівництво Чебоксарської ГЕС у Новочебоксарську перед затопленням 1980–1982 років.
+          <span class="arch-src">Архівне фото 1978 р. &middot; PastVu #1697971</span>
+        </figcaption>
+      </figure>
+    </div>
+
     <p class="prose" style="margin-top:18px; font-size:14.5px;">
       <strong>Хороша новина про архіви:</strong> метричні книги Чебоксарського повіту (<em>ГИА ЧР, Ф. 557, Оп. 8</em>, включно з головним селом Яндашево) уже оцифровані й розпізнані онлайн на <em>Яндекс.Архіві</em>, а один запит по акту народження Станіслава Івановича (<strong>04.03.1941</strong>) миттєво назве точне село, дівоче прізвище його матері та справжнє ім’я прадіда.
     </p>
@@ -720,16 +1138,24 @@
     </p>
 
     <div class="artifact-paper" style="border-color: rgba(49, 91, 72, 0.45); background: linear-gradient(155deg, #F5F8F5 0%, #E9EFEA 100%);">
-      <div class="artifact-stamp" style="color:var(--sage); border-color:rgba(49,91,72,0.45);">Головне відкриття по Торезу (Чистяковому)</div>
-      <p class="artifact-quote" style="font-style:normal; font-size:23px;">
-        Серед усіх <strong>12 810 записів</strong> Чистяківського міського й районного військкоматів знайдено <strong>ЛИШЕ ОДНОГО Мураховського</strong> — <strong>Івана Пилиповича (Філіповича), 1915 р.н.</strong>
-      </p>
-      <p class="prose" style="margin-bottom:10px;">
-        Другого кандидата (1922 р.н.) ми офіційно виключили — перевірка показала, що він із Костянтинівки за 100 км. А у <strong>Івана Пилиповича (1915)</strong> сходиться все: шахтар із Чистякового (освіта 4 класи), дружина <strong>Золотухіна С. Т.</strong>, червоноармієць-радист, повернувся з війни з медалями <strong>«За отвагу» (1945)</strong> та <strong>«За победу над Германией» (1945)</strong>!
-      </p>
-      <p class="prose" style="margin-bottom:0; font-size:14px;">
-        <strong>Цікава деталь із датами призову:</strong> у списках на нього стоять дві дати — <strong>20.05.1941</strong> (рівно за 5 місяців до народження Олександра `20.10.1941`!) та <strong>19–20.05.1944</strong>. Можливі два сценарії: або його призвали на травневі збори 1941-го, він повернувся/мав бронь і пішов на фронт вдруге після визволення у травні 1944-го — або в одній із карток писар сплутав рукописні цифри `4` і `1`, і тоді прадід був поруч із дружиною в Чистяковому і при народженні сина, і всю окупацію до весни 1944-го.
-      </p>
+      <div class="award-row">
+        <div>
+          <div class="artifact-stamp" style="color:var(--sage); border-color:rgba(49,91,72,0.45);">Головне відкриття по Торезу (Чистяковому)</div>
+          <p class="artifact-quote" style="font-style:normal; font-size:23px;">
+            Серед усіх <strong>12 810 записів</strong> Чистяківського міського й районного військкоматів знайдено <strong>ЛИШЕ ОДНОГО Мураховського</strong> — <strong>Івана Пилиповича (Філіповича), 1915 р.н.</strong>
+          </p>
+          <p class="prose" style="margin-bottom:10px;">
+            Другого кандидата (1922 р.н.) ми офіційно виключили — перевірка показала, що він із Костянтинівки за 100 км. А у <strong>Івана Пилиповича (1915)</strong> сходиться все: шахтар із Чистякового (освіта 4 класи), дружина <strong>Золотухіна С. Т.</strong>, червоноармієць-радист, повернувся з війни з медалями <strong>«За отвагу» (1945)</strong> та <strong>«За победу над Германией» (1945)</strong>!
+          </p>
+          <p class="prose" style="margin-bottom:0; font-size:14px;">
+            <strong>Цікава деталь із датами призову:</strong> у списках на нього стоять дві дати — <strong>20.05.1941</strong> (рівно за 5 місяців до народження Олександра 20.10.1941!) та <strong>19–20.05.1944</strong>. Можливі два сценарії: або його призвали на травневі збори 1941-го, він повернувся/мав бронь і пішов на фронт вдруге після визволення у травні 1944-го — або в одній із карток писар сплутав рукописні цифри «4» і «1», і тоді прадід був поруч із дружиною в Чистяковому і при народженні сина, і всю окупацію до весни 1944-го.
+          </p>
+        </div>
+        <div class="award-badge" data-lightbox data-src="./assets/medal_otvaga.png" data-title="Медаль «За отвагу» (зразка 1943 р.)" data-cap="Одна з двох підтверджених бойових нагород чистяківського радиста Івана Пилиповича Мураховського (1945 р.).">
+          <img src="./assets/medal_otvaga.png" loading="lazy" alt="Медаль За отвагу СРСР">
+          <span>Медаль<br>«За отвагу»<br>1945 р.</span>
+        </div>
+      </div>
     </div>
 
     <!-- 300-YEAR LINEAGE -->
@@ -786,6 +1212,44 @@
       </div>
     </div>
 
+    <div class="photo-grid-3">
+      <figure class="arch-fig" data-lightbox data-src="./assets/chistyakovugol_1936.jpg" data-title="Довідник «IX. Чистяківвугілля» (1936 р.)" data-cap="Офіційний реєстр шахт Чистяківського рудоуправління 1936 року: видно шахту № 1 (станція Дронове), ім. Кисельова та сусідні копальні, де працював 21-річний Іван Мураховський.">
+        <div class="arch-img-wrap contain">
+          <span class="arch-year">1936</span>
+          <img src="./assets/chistyakovugol_1936.jpg" loading="lazy" alt="Сторінка архівного довідника Чистяківвугілля 1936 року">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Архівний список шахт «Чистяківвугілля»</strong>
+          Реєстр 1936 р.: станція Дронове, Шахта № 1, ім. Кисельова — та сама мапа, на якій працювали чистяківські гірники.
+          <span class="arch-src">Довідник «Вся Україна та АМСРР», 1936 &middot; MiningWiki</span>
+        </figcaption>
+      </figure>
+
+      <figure class="arch-fig" data-lightbox data-src="./assets/chervona_zirka_mine.jpg" data-title="Шахта № 1 «Червона Зірка» (закл. 1914 р.)" data-cap="Найстаріша антрацитова шахта Чистякового на станції Дронове — пласти 40–60 см рубали лежачи.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">1914</span>
+          <img src="./assets/chervona_zirka_mine.jpg" loading="lazy" alt="Адмінбудівля шахти Червона Зірка у Торезі (Чистяковому)">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Шахта № 1 «Червона Зірка»</strong>
+          Зведена в 1913–1914 рр. біля ст. Дронове — мозаїка на фасаді й досі зберігає дату «1914».
+          <span class="arch-src">Торез (Чистякове) &middot; MiningWiki</span>
+        </figcaption>
+      </figure>
+
+      <figure class="arch-fig" data-lightbox data-src="./assets/chistyakovo_rudoupr.jpg" data-title="Кінний двір Чистяківського рудоуправління" data-cap="Рідкісний старий кадр шахтарського подвір’я до появи масових електровозів і комбайнів.">
+        <div class="arch-img-wrap">
+          <span class="arch-year">Архів рудника</span>
+          <img src="./assets/chistyakovo_rudoupr.jpg" loading="lazy" alt="Кінний двір Чистяківського рудоуправління, старе фото">
+        </div>
+        <figcaption class="arch-cap">
+          <strong>Кінний двір рудоуправління</strong>
+          Автентичний дореволюційний і ранньорадянський побут копалень Чистякового.
+          <span class="arch-src">Історичне фото &middot; MiningWiki / EtoRetro</span>
+        </figcaption>
+      </figure>
+    </div>
+
     <!-- SURVIVAL MIRACLE BOX -->
     <div class="survival-box">
       <div class="act-kicker" style="color:var(--copper-light); text-align:center; margin-bottom:14px;">Диво, завдяки якому народився Тимофій · Окупація Чистякового (31.10.1941 — 02.09.1943)</div>
@@ -803,6 +1267,10 @@
       <p class="prose" style="margin:0; text-align:center; max-width:640px; margin-left:auto; margin-right:auto; font-size:14.5px;">
         <strong>Олександр</strong> народився за 10–11 днів до входу німецьких військ (20.10.1941). <strong>Ніна</strong> — у найлютішу зиму окупації (08.01.1943). За 22 місяці ~10 тисяч людей у місті померли від голоду й хвороб, понад 13 тисяч вивезли до Німеччини, а за 20 км гриміли бої за Савур-Могилу й Міус-фронт. Щоб врятувати немовлят, матері йшли пішки по селах міняти речі на зерно й картоплю. Олександр і Ніна вижили обоє — щоб через двадцять років знайти одне одного.
       </p>
+      <div class="surv-plate" data-lightbox data-src="./assets/saur_mogila_1970.jpg" data-title="Висота Савур-Могила (277,9 м) за 20 км від Чистякового, 1970 р." data-cap="Головний рубіж Міус-фронту влітку 1943 року: саме на тлі боїв за цю висоту визволяли Чистякове, де немовлятами виживали Олександр і Ніна.">
+        <img src="./assets/saur_mogila_1970.jpg" loading="lazy" alt="Монумент на висоті Савур-Могила неподалік Тореза, 1970 р.">
+        <div class="surv-plate-cap">Висота Савур-Могила (277,9 м) за 20 км від Чистякового — рубіж Міус-фронту влітку 1943 р. (архівне фото 1970 р., PastVu #657538)</div>
+      </div>
     </div>
   </div>
 </section>
@@ -912,7 +1380,7 @@
         <div>
           <div class="reg-name">Панфілов Іван Петрович (1905 р.н.) та Сергій Петрович (1906)</div>
           <div class="reg-meta">с. Троїцький Посад / с. Арда, Горномарійський р-н (Марій Ел) · Книга пам’яті / ГА РМЭ</div>
-          <p class="reg-desc">Точний віковий та іменний збіг (Іван, 36 років у 1941-му) у волості <strong>с. Арда</strong> прямо вище Новочебоксарська. Окремий запис у реєстрі — перевіряється за актом народження Станіслава `04.03.1941`.</p>
+          <p class="reg-desc">Точний віковий та іменний збіг (Іван, 36 років у 1941-му) у волості <strong>с. Арда</strong> прямо вище Новочебоксарська. Окремий запис у реєстрі — перевіряється за актом народження Станіслава 04.03.1941.</p>
         </div>
         <span class="reg-tag">Топ-слід · с. Арда</span>
       </div>
@@ -969,6 +1437,10 @@
 
     <div class="life-grid">
       <article class="life-card north">
+        <div class="life-media" data-lightbox data-src="./assets/yakutia_north_1960.jpg" data-title="Заполярна дерев’яна забудова Північної Якутії (1960-ті рр.)" data-cap="Архівний кадр сусіднього північноякутського селища (PastVu #2302052): одноповерхові дерев’яні будинки в снігах, дим котельні й зимові вулиці — саме так виглядало Депутатське до появи панельок у 1980-х.">
+          <img src="./assets/yakutia_north_1960.jpg" loading="lazy" alt="Заполярна дерев’яна вулиця у Північній Якутії, 1960-ті рр.">
+          <div class="life-media-cap">Північна Якутія (архівний кадр 1960-х, PastVu #2302052): дерев’яне селище в снігах — такий вигляд мало Депутатське в роки твого дитинства</div>
+        </div>
         <div class="card-tag" style="color:#96B8C9;">Ларисине Депутатське · 1971–1978</div>
         <h3>Пар над трубами, сніг у жовтні й сонце, що не сідає влітку</h3>
         <ul class="life-bullets">
@@ -980,6 +1452,13 @@
       </article>
 
       <article class="life-card">
+        <div class="life-media">
+          <div class="life-media-split">
+            <img src="./assets/donetsk_pushkin_1970.jpg" loading="lazy" alt="Бульвар Пушкіна у Донецьку і терикони на горизонті, 1970 р." data-lightbox data-src="./assets/donetsk_pushkin_1970.jpg" data-title="Бульвар Пушкіна у Донецьку (1970 р.)" data-cap="Зелений бульвар у центрі міста й терикони шахт на горизонті — буквально перед народженням Тимофія у 1972 р. (PastVu #935725).">
+            <img src="./assets/donetsk_white_swan_1970.jpg" loading="lazy" alt="Універмаг Білий лебідь і клумби троянд у Донецьку, 1970 р." data-lightbox data-src="./assets/donetsk_white_swan_1970.jpg" data-title="Універмаг «Білий лебідь» у Донецьку (1970 р.)" data-cap="Квітники й газони у центрі Донецька епохи «мільйона троянд» 1970–1972 років (PastVu #245740).">
+          </div>
+          <div class="life-media-cap">Бульвар Пушкіна з териконами на горизонті (1970) та універмаг «Білий лебідь» із клумбами (1970) &middot; PastVu</div>
+        </div>
         <div class="card-tag sage">Тимофієвий Донецьк · 1972–1978</div>
         <h3>Мільйон троянд, бульвар Пушкіна й «Шахтар» Базилевича</h3>
         <ul class="life-bullets">
@@ -1030,6 +1509,15 @@
   </div>
 </section>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <button type="button" class="lightbox-close" id="lbClose" aria-label="Закрити фото">&times;</button>
+  <div class="lightbox-inner">
+    <img id="lbImg" src="" alt="">
+    <div class="lightbox-title" id="lbTitle"></div>
+    <p class="lightbox-cap" id="lbCap"></p>
+  </div>
+</div>
+
 <script>
 (function () {
   var bar = document.getElementById('progressBar');
@@ -1053,6 +1541,37 @@
         item.classList.toggle('hidden', !match);
       });
     });
+  });
+
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbTitle = document.getElementById('lbTitle');
+  var lbCap = document.getElementById('lbCap');
+  var lbClose = document.getElementById('lbClose');
+  var triggers = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox]'));
+
+  function closeLb() {
+    lb.classList.remove('open');
+    lbImg.src = '';
+  }
+
+  triggers.forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      lbImg.src = el.getAttribute('data-src') || '';
+      lbImg.alt = el.getAttribute('data-title') || '';
+      lbTitle.textContent = el.getAttribute('data-title') || '';
+      lbCap.textContent = el.getAttribute('data-cap') || '';
+      lb.classList.add('open');
+    });
+  });
+
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) {
+    if (e.target === lb) closeLb();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lb.classList.contains('open')) closeLb();
   });
 })();
 </script>

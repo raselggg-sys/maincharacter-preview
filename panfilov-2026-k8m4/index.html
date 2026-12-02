@@ -409,9 +409,40 @@
   }
   .pt-box strong { display: block; color: var(--gold); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 4px; }
 
+  .world-media {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    display: block;
+    border: 1px solid rgba(132, 123, 113, 0.22);
+  }
+  .world-card.arctic .world-media { border-color: rgba(246, 241, 231, 0.14); }
+  .portal-visuals {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 0 auto 18px;
+  }
+  .portal-thumb {
+    border-radius: 8px;
+    overflow: hidden;
+    height: 92px;
+    border: 1px solid rgba(246, 241, 231, 0.16);
+    background: #100F0E;
+  }
+  .portal-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: sepia(0.12) contrast(1.04) brightness(0.9);
+  }
+
   @media (max-width: 760px) {
     .hero { padding: 38px 0 48px; }
-    .hero-metrics, .moon-grid, .contrast-grid, .portal-teasers { grid-template-columns: 1fr; }
+    .hero-metrics, .moon-grid, .contrast-grid, .portal-teasers, .portal-visuals { grid-template-columns: 1fr; }
     section.chapter { padding: 50px 0; }
     .mirror-panel, .part2-portal { padding: 26px 20px; }
     .roses-banner { grid-template-columns: 1fr; text-align: center; gap: 12px; }
@@ -605,6 +636,7 @@
     <div class="contrast-grid">
       <article class="world-card">
         <div>
+          <img class="world-media" src="./assets/chu_valley_1910.jpg" alt="Переселенське селище біля Біловодського на Чуйській долині, 1910 р." loading="lazy">
           <div class="world-tag">Фрунзе · 3 жовтня 1962 · Юрій</div>
           <h3>Місто-сад біля підніжжя Тянь-Шаню</h3>
           <p>
@@ -625,6 +657,7 @@
 
       <article class="world-card arctic">
         <div>
+          <img class="world-media" src="./assets/yakutia_north_1960.jpg" alt="Заполярна дерев’яна забудова Північної Якутії, 1960–70-ті рр." loading="lazy">
           <div class="world-tag">Депутатське · 14 жовтня 1971 · Лариса</div>
           <h3>Дерев’яні будинки на палях і 46 днів до полярної ночі</h3>
           <p>
@@ -710,6 +743,12 @@
       <p>
         Після твоїх повідомлень ми підняли архіви Семиріччя, Поволжя, Чувашії та 70 військкоматів Донеччини. Те, що знайшлося — з іменами можливих прадідів, затопленим селом біля Новочебоксарська і реальним побутом ваших родин — зібрано в Частині II.
       </p>
+
+      <div class="portal-visuals">
+        <div class="portal-thumb"><img src="./assets/belovodskoe_church_1991.jpg" alt="Дерев’яний храм у с. Біловодське" loading="lazy"></div>
+        <div class="portal-thumb"><img src="./assets/kozmodemyansk_wharf_1900.jpg" alt="Пристань і судна на Волзі ~1900" loading="lazy"></div>
+        <div class="portal-thumb"><img src="./assets/chervona_zirka_mine.jpg" alt="Шахта Червона Зірка у Чистяковому" loading="lazy"></div>
+      </div>
 
       <div class="portal-teasers">
         <div class="pt-box">
