@@ -204,10 +204,15 @@
       color: #ffffff;
     }
 
+    section[id] {
+      scroll-margin-top: 72px;
+    }
+
     .hl-lime {
       background: var(--accent);
       color: var(--ink);
-      padding: 0 8px 2px;
+      padding: 1px 10px 3px;
+      display: inline;
       box-decoration-break: clone;
       -webkit-box-decoration-break: clone;
     }
@@ -386,44 +391,48 @@
     .hero {
       background: var(--cinema);
       color: #ffffff;
-      padding: clamp(36px, 6vw, 76px) 0 clamp(48px, 7vw, 88px);
+      padding: clamp(22px, 3vw, 40px) 0 clamp(40px, 5vw, 68px);
       border-bottom: 4px solid var(--accent);
+    }
+
+    .hero .clapper {
+      margin-bottom: clamp(20px, 2.8vw, 34px);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-      gap: clamp(28px, 5vw, 64px);
-      align-items: end;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+      gap: clamp(24px, 4vw, 52px);
+      align-items: center;
     }
 
     .hero-kicker {
       font-family: var(--font-sans);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--accent);
-      margin: 0 0 22px;
+      margin: 0 0 16px;
     }
 
     .hero-title {
       font-family: var(--font-sans);
       font-weight: 800;
-      font-size: clamp(36px, 5.4vw, 68px);
-      line-height: 0.98;
-      letter-spacing: -0.03em;
-      margin: 0 0 26px;
+      font-size: clamp(32px, 3.85vw, 50px);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 20px;
       color: #ffffff;
     }
 
     .hero-deck {
       font-family: var(--font-body);
-      font-size: clamp(17px, 1.8vw, 20px);
-      line-height: 1.62;
+      font-size: clamp(16px, 1.45vw, 18.5px);
+      line-height: 1.58;
       color: rgba(255, 255, 255, 0.86);
-      max-width: 56ch;
-      margin: 0 0 34px;
+      max-width: 54ch;
+      margin: 0 0 26px;
     }
 
     .hero-actions {
@@ -512,13 +521,13 @@
     }
 
     .hero-frame-wrap img {
-      aspect-ratio: 4 / 4.25;
+      aspect-ratio: 4 / 3.6;
       object-fit: cover;
     }
 
     .hero-kpi-strip {
-      margin-top: clamp(40px, 6vw, 68px);
-      padding-top: 28px;
+      margin-top: clamp(28px, 4vw, 48px);
+      padding-top: 24px;
       border-top: 1px solid var(--rule-dark);
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -817,6 +826,10 @@
       font-weight: 700;
       fill: #ffffff;
       letter-spacing: 0.04em;
+      paint-order: stroke;
+      stroke: #0e0e0d;
+      stroke-width: 5px;
+      stroke-linejoin: round;
     }
 
     .map-node.is-active text {
@@ -1500,7 +1513,7 @@
         <div>
           <p class="hero-kicker">Документальна хроніка роду · 4 покоління · 2 імперії</p>
           <h1 class="hero-title">
-            Щоб 24 грудня 1995-го на чернівецькому Гравітоні народився один хлопець, три покоління мали <mark class="hl-lime">вижити там, де виживали не всі.</mark>
+            Щоб 24 грудня 1995-го на Гравітоні народився один хлопець, три покоління мали<br><mark class="hl-lime">вижити там, де виживали не всі.</mark>
           </h1>
           <p class="hero-deck">
             Ця історія почалася не в пологовому будинку в Чернівцях. Вона почалася за 103 роки до твого народження — в галицьких селах під Золочевом і на буковинському прикордонні. І пройшла крізь товарняки до Сибіру, уральські домни та дві світові війни.
@@ -1980,17 +1993,17 @@
 
               <g class="map-node" data-geo="andriivka" tabindex="0" role="button" aria-label="Андріївка / Ферліївка">
                 <circle class="node-dot" cx="218" cy="176" r="7" fill="#ffffff" stroke="#0e0e0d" stroke-width="2"/>
-                <text x="128" y="170">АНДРІЇВКА</text>
+                <text x="122" y="172">АНДРІЇВКА</text>
               </g>
 
               <g class="map-node" data-geo="vilshanka" tabindex="0" role="button" aria-label="Мала Вільшанка / Вішанка">
                 <circle class="node-dot" cx="236" cy="190" r="7" fill="#c5f05a" stroke="#0e0e0d" stroke-width="2"/>
-                <text x="248" y="196">МАЛА ВІЛЬШАНКА («ВІШАНКА»)</text>
+                <text x="252" y="212">МАЛА ВІЛЬШАНКА («ВІШАНКА»)</text>
               </g>
 
               <g class="map-node" data-geo="shubranets" tabindex="0" role="button" aria-label="Шубранець">
                 <circle class="node-dot" cx="278" cy="258" r="7" fill="#ffffff" stroke="#0e0e0d" stroke-width="2"/>
-                <text x="190" y="256">ШУБРАНЕЦЬ</text>
+                <text x="174" y="262">ШУБРАНЕЦЬ</text>
               </g>
 
               <g class="map-node" data-geo="toporivtsi" tabindex="0" role="button" aria-label="Топорівці">
@@ -2179,7 +2192,7 @@
       <div class="lime-cta-grid">
         <div>
           <p class="chapter-subtag" style="color: var(--ink);">Фінал першого тому — і початок другого</p>
-          <h2 class="head-bold" style="margin-bottom: 20px;">Твій фільм уже знято архівами. Залишилось додати голос сім’ї<span class="end-mark" style="background:#ffffff;" aria-hidden="true"></span></h2>
+          <h2 class="head-bold" style="margin-bottom: 20px;">Твій фільм уже знято архівами. Залишилось додати голос сім’ї<span class="end-mark" style="background:#111111; border-color:#111111;" aria-hidden="true"></span></h2>
           <p class="deck" style="margin-bottom: 28px;">Те, що ти щойно прочитав — лише перший глибокий прохід по відкритих архівах. Ось три речі, які зроблять із цієї хроніки фінальну родинну книгу:</p>
           <div class="hero-actions">
             <a class="btn-ink" href="#archive-vault">Відкрити архівну шафу</a>
