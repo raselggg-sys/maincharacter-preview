@@ -773,9 +773,13 @@
       border-left-color: var(--bukovina);
     }
 
-    .archive-callout strong {
+    .archive-callout > strong:first-child {
       display: block;
       margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .archive-callout strong {
       color: var(--ink);
     }
 
@@ -1468,48 +1472,48 @@
                 <text x="48" y="62" font-family="Georgia, serif" font-style="italic" font-size="12" fill="#466876">р. Ельба</text>
 
                 <path d="M 270 285 C 320 278, 370 290, 425 305" fill="none" stroke="#8ab0bf" stroke-width="2.5" opacity="0.55"/>
-                <text x="342" y="314" font-family="Georgia, serif" font-style="italic" font-size="11.5" fill="#466876">р. Прут</text>
+                <text x="415" y="324" font-family="Georgia, serif" font-style="italic" font-size="11.5" fill="#466876">р. Прут</text>
 
                 <!-- Route 1: Bukovina -> Elbe (1944-1945) -->
                 <path d="M 326 286 C 245 245, 175 185, 96 122" fill="none" stroke="#9a4528" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arrowBuk)"/>
-                <text x="148" y="218" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#9a4528" transform="rotate(-32 148 218)">1944–1945 · 1-й і 2-й Білоруські фронти</text>
+                <text x="128" y="144" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#9a4528" transform="rotate(35 128 144)">1944–1945 · 1-й і 2-й Білоруські фронти</text>
 
                 <!-- Route 2: Galicia -> Prokopyevsk (1947-1954) -->
-                <path d="M 325 190 C 445 145, 555 128, 666 130" fill="none" stroke="#264b5d" stroke-width="2.8" marker-end="url(#arrowGal)"/>
-                <text x="442" y="132" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#264b5d">21.10.1947 · Операція «Захід»</text>
+                <path d="M 330 176 C 420 128, 545 118, 662 132" fill="none" stroke="#264b5d" stroke-width="2.8" marker-end="url(#arrowGal)"/>
+                <text x="468" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#264b5d">21.10.1947 · Операція «Захід»</text>
 
                 <!-- Return to Galicia & Union in Chernivtsi -->
-                <path d="M 666 144 C 555 182, 435 202, 338 198" fill="none" stroke="#264b5d" stroke-width="1.8" stroke-dasharray="3 4" marker-end="url(#arrowGal)"/>
-                <text x="462" y="196" font-family="Inter, sans-serif" font-size="10.5" fill="#264b5d">звільнення 22.12.1954 (~1955)</text>
+                <path d="M 666 148 C 585 224, 445 242, 332 204" fill="none" stroke="#264b5d" stroke-width="1.8" stroke-dasharray="3 4" marker-end="url(#arrowGal)"/>
+                <text x="520" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#264b5d">звільнення 22.12.1954 (~1955)</text>
 
                 <path d="M 318 205 L 318 275" fill="none" stroke="#1f1b18" stroke-width="1.8" stroke-dasharray="3 3" marker-end="url(#arrowGal)"/>
 
                 <!-- Zoom inset box for Zolochivshchyna 1.33 km -->
-                <g transform="translate(26, 268)">
-                  <rect width="218" height="146" rx="8" fill="#fcf9f2" stroke="#c2b299" stroke-width="1.2"/>
+                <g transform="translate(24, 266)">
+                  <rect width="234" height="152" rx="8" fill="#fcf9f2" stroke="#c2b299" stroke-width="1.2"/>
                   <text x="12" y="20" font-family="JetBrains Mono, monospace" font-size="10" fill="#766a5e">МІКРОМАПА ЗОЛОЧІВЩИНИ</text>
-                  <line x1="12" y1="27" x2="206" y2="27" stroke="#dcd1be"/>
-                  <circle cx="52" cy="70" r="6" fill="#264b5d"/>
-                  <text x="20" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Куткір</text>
-                  <text x="20" y="88" font-family="Inter, sans-serif" font-size="9.5" fill="#766a5e">РКЦ парафія</text>
+                  <line x1="12" y1="27" x2="222" y2="27" stroke="#dcd1be"/>
+                  <circle cx="42" cy="78" r="6" fill="#264b5d"/>
+                  <text x="42" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Куткір</text>
+                  <text x="42" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#766a5e">РКЦ парафія</text>
 
-                  <circle cx="122" cy="78" r="7" fill="#264b5d"/>
-                  <text x="102" y="62" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Андріївка</text>
-                  <text x="92" y="96" font-family="Inter, sans-serif" font-size="9.5" fill="#544b42">(Ферліївка до 1946)</text>
+                  <circle cx="128" cy="78" r="7" fill="#264b5d"/>
+                  <text x="128" y="49" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Андріївка</text>
+                  <text x="128" y="61" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" fill="#544b42">(Ферліївка до 1946)</text>
 
-                  <line x1="129" y1="81" x2="165" y2="108" stroke="#9a4528" stroke-width="2"/>
-                  <text x="148" y="88" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#9a4528">1,33 км</text>
+                  <line x1="135" y1="83" x2="178" y2="114" stroke="#9a4528" stroke-width="2"/>
+                  <text x="170" y="92" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#9a4528">1,33 км</text>
 
-                  <circle cx="171" cy="112" r="7" fill="#9a4528"/>
-                  <text x="102" y="131" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Мала Вільшанка («Вішанка»)</text>
+                  <circle cx="184" cy="118" r="7" fill="#9a4528"/>
+                  <text x="118" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1f1b18">Мала Вільшанка («Вішанка»)</text>
                 </g>
 
                 <!-- Interactive Pins -->
-                <g class="map-pin active" data-geo="galicia_villages" transform="translate(318, 192)">
+                <g class="map-pin active" data-geo="galicia_villages" transform="translate(318, 188)">
                   <circle r="16" fill="#264b5d" opacity="0.16"/>
                   <circle class="pin-dot" r="8" fill="#264b5d" stroke="#fcf9f2" stroke-width="2"/>
-                  <text x="14" y="-6" font-family="Cormorant Garamond, serif" font-size="18" font-weight="700" fill="#1f1b18">Андріївка · Мала Вільшанка</text>
-                  <text x="14" y="10" font-family="Inter, sans-serif" font-size="11" fill="#544b42">Золочівський р-н (Галичина)</text>
+                  <text x="16" y="-4" font-family="Cormorant Garamond, serif" font-size="18" font-weight="700" fill="#1f1b18">Андріївка · Мала Вільшанка</text>
+                  <text x="16" y="12" font-family="Inter, sans-serif" font-size="11" fill="#544b42">Золочівський р-н (Галичина)</text>
                 </g>
 
                 <g class="map-pin" data-geo="bukovina_villages" transform="translate(332, 290)">
@@ -1526,11 +1530,11 @@
                   <text x="13" y="11" font-family="Inter, sans-serif" font-size="11" fill="#544b42">квітень–травень 1945</text>
                 </g>
 
-                <g class="map-pin" data-geo="prokopyevsk" transform="translate(674, 134)">
+                <g class="map-pin" data-geo="prokopyevsk" transform="translate(676, 136)">
                   <circle r="16" fill="#264b5d" opacity="0.16"/>
                   <circle class="pin-dot" r="8" fill="#264b5d" stroke="#fcf9f2" stroke-width="2"/>
-                  <text x="-152" y="-12" font-family="Cormorant Garamond, serif" font-size="18" font-weight="700" fill="#1f1b18">м. Прокоп’євськ</text>
-                  <text x="-152" y="3" font-family="Inter, sans-serif" font-size="11" fill="#544b42">Кузбас · 1947–1954</text>
+                  <text x="0" y="-40" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="18" font-weight="700" fill="#1f1b18">м. Прокоп’євськ</text>
+                  <text x="0" y="-24" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#544b42">Кузбас · 1947–1954</text>
                 </g>
               </svg>
             </div>
@@ -1600,7 +1604,7 @@
               <h3 class="tl-title">Ранні носії прізвища <em>Osyka</em> у сусідній парафії Буськ</h3>
               <span class="badge badge-fact">Geneteka PTG</span>
             </div>
-            <p class="tl-body">В індексах греко-католицької парафії Буськ зафіксовано шлюби дітей Jan та Marta Osyka (1871 і 1881 рр.) — найближчий хронологічний контекст перед народженням прадіда Григорія.</p>
+            <p class="tl-body">В індексах греко-католицької парафії Буськ зафіксовано шлюби синів Jan Faliński та Marta Osyka (1871 і 1881 рр.) — найближчий хронологічний контекст перед народженням прадіда Григорія.</p>
           </article>
 
           <article class="timeline-item" data-branch="galicia">
@@ -2235,7 +2239,7 @@
         <div class="section-head">
           <div>
             <span class="section-num">Розділ 09 · Жива пам’ять</span>
-            <h2>П’ять запитань для мами Ніни та старших родини</h2>
+            <h2>Чотири запитання для мами Ніни та старших родини</h2>
             <p class="section-desc">
               Коротка бесіда з мамою Ніною Василівною, бабусями Веронікою та Ганною і дідусем Василем допоможе миттєво з’єднати знайдені архівні нитки.
             </p>
@@ -2270,7 +2274,7 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>MAIN CHARACTER · Код Походження</strong> — приватний сімейний архів Осики Руслана (`noindex, nofollow`).
+        <strong>MAIN CHARACTER · Код Походження</strong> — приватний сімейний архів Осики Руслана (приватна версія, закрита від індексації пошуковими системами: <code>noindex, nofollow</code>).
       </div>
       <div>
         Першоджерела: АГУМВСУЛО (Р-831), ЦДІАЛ, ДАЛО, ДАЧвО, Kramerius VHÚ ČR, ÖNB / Wikimedia Commons, WIG 1935, ЦАМО.
@@ -2422,7 +2426,7 @@
           places: "с. Шубранець → Європа (переказ: правий берег р. Ельби)",
           jurisdiction: "Австро-Угорщина · Румунія · УРСР",
           relatives: "дружина Пентелюк Минодора Олександрівна (~1910); син Василь (1934), загалом 5 дітей",
-          note: "Прямий рядок Садагурського РВК фіксує призов 23.06.1941. Три справи ЦАМО доводять шлях односельців Шубранця через 1-й і 2-й Білоруські фронти до Ельби (1945). Суворо розведений із полоненим Петером Мудрим 1924 р.н."
+          note: "Прямий рядок Садагурського РВК фіксує призов 23.06.1941. Три справи ЦАМО доводять шлях односельців із Шубранця та Садгірського району через 1-й і 2-й Білоруські фронти до Ельби (1945). Суворо розведений із полоненим Петером Мудрим 1924 р.н."
         },
         mynodora: {
           name: "Мудра-Пентелюк Минодора Олександрівна",
