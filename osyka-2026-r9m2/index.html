@@ -520,9 +520,278 @@
       background: var(--cinema-soft);
     }
 
-    .hero-frame-wrap img {
+    .hero-frame-wrap img,
+    .hero-frame-wrap video {
+      width: 100%;
+      display: block;
       aspect-ratio: 4 / 3.6;
       object-fit: cover;
+    }
+
+    .cinema-video-frame {
+      position: relative;
+      background: var(--cinema-soft);
+      border: 1px solid var(--rule-dark);
+      overflow: hidden;
+    }
+
+    .cinema-video-frame--paper {
+      border: 1px solid var(--ink);
+      background: var(--cinema);
+    }
+
+    .cinema-video-frame video {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-sans);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      display: inline-block;
+      animation: livePulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .link-plain-btn {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ================= GRAVITON YOUTH LORE SUB-BLOCKS ================= */
+    .lore-band {
+      margin-top: clamp(48px, 6vw, 80px);
+      padding-top: clamp(32px, 4vw, 52px);
+      border-top: 2px solid var(--ink);
+    }
+
+    .lore-grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: start;
+      margin-top: 28px;
+    }
+
+    .lore-card {
+      border-top: 1.5px solid var(--ink);
+      padding-top: 18px;
+    }
+
+    .lore-card-kicker {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin: 0 0 8px;
+    }
+
+    .lore-card-title {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      font-size: clamp(20px, 2.3vw, 26px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+    }
+
+    .skoda-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(16px, 2.5vw, 28px);
+      margin-top: 28px;
+      align-items: start;
+    }
+
+    /* ================= SENSORY DAY-IN-THE-LIFE BEATS ================= */
+    .sensory-panel {
+      margin-top: clamp(40px, 5vw, 68px);
+      border-top: 2px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
+      padding: clamp(26px, 3.5vw, 42px) 0;
+      background: var(--paper);
+    }
+
+    .sensory-panel--dark {
+      background: transparent;
+      border-top: 1px solid var(--rule-dark);
+      border-bottom: 1px solid var(--rule-dark);
+      margin-top: clamp(36px, 5vw, 56px);
+    }
+
+    .sensory-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(20px, 4vw, 44px);
+      align-items: start;
+      margin-bottom: 28px;
+    }
+
+    .sensory-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      border-top: 1px solid var(--rule);
+      padding-top: 22px;
+    }
+
+    .sensory-panel--dark .sensory-grid {
+      border-top-color: var(--rule-dark);
+    }
+
+    .sensory-cell {
+      border-left: 2px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    .sensory-k {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .sensory-panel--dark .sensory-k {
+      color: var(--accent);
+    }
+
+    .sensory-v {
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      line-height: 1.56;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .sensory-panel--dark .sensory-v {
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* ================= SHOWSTOPPER: ART-RECONSTRUCTION GALLERY ================= */
+    .art-gallery-section {
+      background: var(--cinema);
+      color: #ffffff;
+      padding: clamp(68px, 8vw, 118px) 0;
+      border-top: 4px solid var(--accent);
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .art-disclaimer {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      margin-bottom: 18px;
+    }
+
+    .art-grid {
+      margin-top: clamp(32px, 4vw, 52px);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(28px, 4vw, 48px);
+      align-items: start;
+    }
+
+    .art-card {
+      border-top: 2px solid var(--accent);
+      padding-top: 18px;
+    }
+
+    .art-card--offset {
+      margin-top: 36px;
+    }
+
+    .art-card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .art-card-era {
+      font-family: var(--font-loud);
+      font-size: 26px;
+      line-height: 1;
+      color: #ffffff;
+    }
+
+    .art-card .ed-photo-btn {
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: var(--cinema-soft);
+    }
+
+    .art-card .ed-photo-btn img {
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .art-card-title {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      font-size: 20px;
+      line-height: 1.2;
+      color: #ffffff;
+      margin: 14px 0 8px;
+    }
+
+    .art-card-copy {
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.56;
+      color: rgba(255, 255, 255, 0.82);
+      margin: 0 0 12px;
+    }
+
+    .art-card-punch {
+      font-family: var(--font-hand);
+      font-size: 23px;
+      line-height: 1.18;
+      color: var(--accent);
+      margin: 0;
     }
 
     .hero-kpi-strip {
@@ -1440,8 +1709,20 @@
       .cast-layout,
       .book-manifesto-grid,
       .lime-cta-grid,
-      .spread-demo {
+      .spread-demo,
+      .lore-grid-2,
+      .sensory-head,
+      .art-grid {
         grid-template-columns: 1fr;
+      }
+      .skoda-strip {
+        grid-template-columns: 1fr;
+      }
+      .sensory-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .art-card--offset {
+        margin-top: 0;
       }
       .spread-page--left {
         border-right: 0;
@@ -1492,8 +1773,9 @@
           <li><a href="#graviton">01 Гравітон</a></li>
           <li><a href="#siberia">02 Сибір</a></li>
           <li><a href="#ural">03 Урал і Ельба</a></li>
+          <li><a href="#time-travel">Арт-епохи</a></li>
           <li><a href="#atlas">04 Карта</a></li>
-          <li><a href="#book-edition">05 Твоя книга</a></li>
+          <li><a href="#book-edition">05 Книга</a></li>
           <li><a href="#archive-vault">Архів</a></li>
         </ul>
       </nav>
@@ -1527,13 +1809,11 @@
         <div class="hero-visual-col">
           <figure class="ed-figure">
             <div class="hero-frame-wrap">
-              <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_pastvu_graviton_chernivtsi_1985.jpg" data-title="Завод «Гравітон» у Чернівцях, 1985 рік" data-cap="Один із корпусів заводу мікроелектроніки «Гравітон», навколо якого виріс твій мікрорайон на вулиці Руській. Архівне плівкове фото 1985 р., PastVu cid=1935543.">
-                <img src="./assets/c2_pastvu_graviton_chernivtsi_1985.jpg" alt="Один із корпусів заводу Гравітон у Чернівцях, 1985 рік">
-              </button>
+              <video src="./media/c2_vid_graviton_1985.mp4" autoplay loop muted playsinline poster="./assets/c2_pastvu_graviton_chernivtsi_1985.jpg" aria-label="Живий архів: корпус заводу Гравітон у Чернівцях, 1985 рік"></video>
             </div>
             <figcaption class="ed-caption ed-caption--dark">
-              <span>Завод «Гравітон», Чернівці — серце мікрорайону, де ти виріс</span>
-              <span class="cap-src">1985 · PastVu</span>
+              <span>Завод «Гравітон», Чернівці — серце мікрорайону, де ти виріс · <button type="button" class="link-plain-btn" data-lightbox="./assets/c2_pastvu_graviton_chernivtsi_1985.jpg" data-title="Завод «Гравітон» у Чернівцях, 1985 рік" data-cap="Один із корпусів заводу мікроелектроніки «Гравітон», навколо якого виріс твій мікрорайон на вулиці Руській. Архівне плівкове фото 1985 р., PastVu cid=1935543.">оригінал фото</button></span>
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>Живий архів · 1985</span>
             </figcaption>
           </figure>
           <div style="display:flex; align-items:center; gap:12px; padding-left:4px;">
@@ -1630,11 +1910,111 @@
         </figure>
 
         <div class="stagger-c" style="padding-top: 12px;">
-          <span class="hand-note">А тепер перемотаймо плівку на 48 років назад — у ніч, коли твій дід Омелян почув стукіт у двері...</span>
+          <span class="hand-note">Виріс у тіні бетонних цехів «Гравітону» — а потім сам запустив там власне виробництво. Повне коло!</span>
           <svg class="hand-arrow" viewBox="0 0 60 44" fill="none" style="margin-top:14px;" aria-hidden="true">
             <path d="M12 4 C 14 20, 26 30, 48 36" stroke="#111111" stroke-width="1.8" stroke-linecap="round"/>
             <path d="M40 28 L 49 36 L 38 40" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
+        </div>
+      </div>
+
+      <!-- Graviton Youth Lore: Ruska 279, Full Circle at the Plant, Tough 90s-2000s -->
+      <div class="lore-band">
+        <p class="chapter-subtag">Гравітон 1990–2010-х · Школа вулиці та повне коло</p>
+        <h3 class="head-quiet">Перша зупинка «Гравітон», район із характером і власний цех у бетоні заводу</h3>
+
+        <div class="lore-grid-2">
+          <div class="lore-card">
+            <p class="lore-card-kicker">Вулиця Руська, 279 · 9-поверхові панельки</p>
+            <h4 class="lore-card-title">Двір на околиці й контраст двох Чернівців</h4>
+            <div class="story-copy">
+              <p><span class="lead-in">Чернівці завжди мали два обличчя:</span> листівковий «маленький Відень» із бруківкою та Кобилянською — і суворий бетонний Гравітон на краю Руської. Дев’ятиповерхові панельки з різнобійними балконами, високовольтні опори просто під вікнами, перебої з водою на верхніх поверхах і двори 90-х — початку 2000-х, де «район із характером» швидко вчив тримати удар і зчитувати людей із першого погляду.</p>
+              <p><span class="lead-in">Іронія повного кола на заводі «Гравітон» (Руська, 248):</span> хлопцем ти ростеш поруч із цими монументальними корпусами радянської мікроелектроніки, які в 90-х завмерли після розпаду замовлень. А за кілька років уже дорослим сам заходиш усередину того самого заводу — орендуєш високий бетонний цех і запускаєш там власне виробництво.</p>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 18px; align-items: start;">
+            <figure class="ed-figure">
+              <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_ruska279_area_2.jpg" data-title="Перша зупинка «Гравітон» і дев’ятиповерхівки на вулиці Руській (2014)" data-cap="Вулиця Руська за ~260 метрів від будинку 279: зупинка громадського транспорту, тротуар і типові 9-поверхові панельки мікрорайону Гравітон. Wikimedia Commons (CC BY 3.0).">
+                <img src="./assets/c2_graviton_ruska279_area_2.jpg" alt="Зупинка Гравітон і дев’ятиповерхові панельки на вулиці Руській у Чернівцях" style="aspect-ratio: 4 / 3;">
+              </button>
+              <figcaption class="ed-caption">
+                <span>Зупинка «Гравітон» на Руській — точка щоденного старту</span>
+                <span class="cap-src">2014 · Commons</span>
+              </figcaption>
+            </figure>
+
+            <figure class="ed-figure">
+              <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_panel_view.jpg" data-title="Дев’ятиповерхова панелька мікрорайону Гравітон (2010)" data-cap="Характерний двір Гравітону: 9-поверхова панелька, засклені балкони, високовольтна опора, супутникові тарілки й авто 2000-х. Wikimedia Commons (CC BY 3.0).">
+                <img src="./assets/c2_graviton_panel_view.jpg" alt="Дев’ятиповерхова панелька та двір мікрорайону Гравітон у Чернівцях, 2010" style="aspect-ratio: 3 / 4;">
+              </button>
+              <figcaption class="ed-caption">
+                <span>Панельки й двір Гравітону 2000-х</span>
+                <span class="cap-src">2010 · Commons</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- Old Skoda Trolleybuses & Student Malva -->
+      <div class="lore-band">
+        <div class="stepped-2col">
+          <div class="story-copy">
+            <p class="chapter-subtag">З 9-го класу до університету · Маршрут через усю Руську</p>
+            <h3 class="head-quiet" style="margin-bottom: 18px;">Рогаті чеські «Шкоди» на бруківці й дорога в місто</h3>
+            <p><span class="lead-in">З дев’ятого класу й аж до університету</span> твій ранок починався зі скреготу дверей-гармошок старих чехословацьких тролейбусів <strong>Škoda 9Tr</strong> і <strong>14Tr</strong>. Хтось пам’ятає свою «десятку» на маршруті, а легендарною прямою лінією від Гравітону через усю Руську до Держуніверситету десятиліттями йшла «двійка» на тих самих витривалих «Шкодах».</p>
+            <p><span class="lead-in">На підйомі Руської двигун характерно завивав,</span> кузов підстрибував на стиках бруківки, взимку в салоні дихалося парою, а за двадцять п’ять хвилин за вікном сірі панельки околиці змінювалися австрійськими кам’яницями центру.</p>
+          </div>
+
+          <div class="lore-card offset-down">
+            <p class="lore-card-kicker">Головна, 44 · Культова студентська точка</p>
+            <h4 class="lore-card-title">«Мальва» та гарячі бутерброди в червоному соусі</h4>
+            <div class="story-copy" style="margin-bottom: 18px;">
+              <p><span class="lead-in">У студентських Чернівцях слово «бутерброди» мало одну адресу:</span> спуститися сходами в напівпідвал світло-блакитної кам’яниці «Мальва» на Головній, 44. Гарячий запечений бутерброд на пів тарілки — ковбаса, сир, яйце, зелень — і обов’язкова піала фірмового червоного томатного соусу зверху. «По Мальві й на Соборну» — свій пароль покоління.</p>
+            </div>
+            <figure class="ed-figure">
+              <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_malva_holovna44.jpg" data-title="Будинок на вул. Головній, 44 із вивіскою легендарної «Мальви» (2016)" data-cap="Історична світло-блакитна кам’яниця на Головній, 44 у центрі Чернівців: праворуч унизу над входом у напівпідвал видно справжню вивіску «МАЛЬВА». Wikimedia Commons (CC BY-SA 4.0).">
+                <img src="./assets/c2_graviton_malva_holovna44.jpg" alt="Кам’яниця на вулиці Головній, 44 у Чернівцях із вивіскою Мальва" style="aspect-ratio: 16 / 10;">
+              </button>
+              <figcaption class="ed-caption">
+                <span>Головна, 44 — праворуч унизу та сама вивіска «МАЛЬВА»</span>
+                <span class="cap-src">2016 · Commons</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="skoda-strip">
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_9tr_2002.jpg" data-title="Тролейбус Škoda 9Tr № 203 на маршруті № 2 (Чернівці, серпень 2002)" data-cap="Автентичний синьо-білий Škoda 9Tr із маршрутною табличкою № 2 (Гравітон — Університет) у центрі Чернівців, 2002 рік. Wikimedia Commons (CC BY-SA 3.0).">
+              <img src="./assets/c2_graviton_skoda_9tr_2002.jpg" alt="Синьо-білий тролейбус Škoda 9Tr № 203 у Чернівцях, 2002 рік" style="aspect-ratio: 4 / 3;">
+            </button>
+            <figcaption class="ed-caption">
+              <span>Škoda 9Tr № 203 · маршрут № 2 до Університету</span>
+              <span class="cap-src">2002 · Commons</span>
+            </figcaption>
+          </figure>
+
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_9tr_ruska.jpg" data-title="Тролейбус Škoda 9Tr № 214 на вулиці Руській (2013)" data-cap="Легендарна високопідлогова чеська «Шкода» 9Tr із круглим передком на вулиці Руській у Чернівцях. Wikimedia Commons (Public Domain).">
+              <img src="./assets/c2_graviton_skoda_9tr_ruska.jpg" alt="Тролейбус Škoda 9Tr № 214 на вулиці Руській у Чернівцях" style="aspect-ratio: 4 / 3;">
+            </button>
+            <figcaption class="ed-caption">
+              <span>Škoda 9Tr на підйомі вулиці Руської</span>
+              <span class="cap-src">2013 · PD</span>
+            </figcaption>
+          </figure>
+
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_14tr_ruska.jpg" data-title="Тролейбус Škoda 14Tr № 226 на бруківці вулиці Руської (2013)" data-cap="Класичний Škoda 14Tr на бруківці Руської — дорога, якою ти роками їздив із Гравітону в центр. Wikimedia Commons (Public Domain).">
+              <img src="./assets/c2_graviton_skoda_14tr_ruska.jpg" alt="Тролейбус Škoda 14Tr № 226 на бруківці вулиці Руської" style="aspect-ratio: 4 / 3;">
+            </button>
+            <figcaption class="ed-caption">
+              <span>Škoda 14Tr на бруківці Руської</span>
+              <span class="cap-src">2013 · PD</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </div>
@@ -1728,16 +2108,55 @@
             <button type="button" class="ed-photo-btn" data-lightbox="./assets/m2_photo_mala_vilshanka_church_1704.jpg" data-title="Церква Св. Архангела Михаїла (1704), с. Мала Вільшанка" data-cap="Триверха дерев’яна церква 1704 року в Малій Вільшанці — вона стояла тут задовго до 1947-го і пам’ятає твого діда Омеляна й прадіда Григорія.">
               <img src="./assets/m2_photo_mala_vilshanka_church_1704.jpg" alt="Дерев’яна церква 1704 року у селі Мала Вільшанка" style="aspect-ratio: 4 / 3;">
             </button>
+          <figcaption class="ed-caption">
+            <span>Церква 1704 року в Малій Вільшанці — останнє, що вони бачили перед ешелоном</span>
+            <span class="cap-src">Мала Вільшанка</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+      <!-- Sensory Day-in-the-Life: Galicia 1920s–1947 -->
+      <div class="sensory-panel">
+        <div class="sensory-head">
+          <div>
+            <p class="chapter-subtag">Один день із життя твоїх предків · Галичина, 1920-ті — 1947</p>
+            <h3 class="head-quiet" style="margin-bottom: 14px;">До світанку над Гологіркою і ніч, коли забрали все</h3>
+            <p style="font-family: var(--font-body); font-size: 15.5px; line-height: 1.6; margin: 0;">Ще ввечері 20 жовтня 1947 року в хаті пахло житнім хлібом і вологою осінньою землею. А о четвертій ранку в шибку постукали прикладами — на збори дали лічені хвилини перед дорогою на станцію Красне й 4 300 км у товарних «теплушках».</p>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_zolochiv_rynek_1934.jpg" data-title="Золочівський ринок, 1934 рік — побут Золочівщини" data-cap="Галицький господар у чоботах і суконній свиті несе в’язанки прядива (льону/конопель), позаду жінка в темній хустці — саме сюди їздили на торг із Малої Вільшанки та Андріївки. PastVu #746897.">
+              <img src="./assets/c2_era_zolochiv_rynek_1934.jpg" alt="Золочівський ринок, 1934 рік — галицький господар із в’язанками прядива" style="aspect-ratio: 16 / 10;">
+            </button>
             <figcaption class="ed-caption">
-              <span>Церква 1704 року в Малій Вільшанці — останнє, що вони бачили перед ешелоном</span>
-              <span class="cap-src">Мала Вільшанка</span>
+              <span>Золочівський ринок, 1934 — світ, із якого вийшов твій дід Омелян</span>
+              <span class="cap-src">1934 · PastVu</span>
             </figcaption>
           </figure>
+        </div>
+
+        <div class="sensory-grid">
+          <div class="sensory-cell">
+            <p class="sensory-k">Що бачили</p>
+            <p class="sensory-v">Білені хати під солом’яними стріхами й дерев’яну церкву св. Михаїла 1704 року, яку перевезли в Малу Вільшанку в 1925-му, коли малому Омелянові було чотири.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чим пахло</p>
+            <p class="sensory-v">Димом соснових дров із глиняної печі, кислим житнім хлібом раз на тиждень, мокрим льоном біля Гологірки, а в неділю — воском і ладаном.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Що їли</p>
+            <p class="sensory-v">Бульбу в мундирах зі смальцем, пісний борщ на буряковому квасі, куліш, вареники з капустою чи сиром; свинину — лише на великі свята.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чого боялись</p>
+            <p class="sensory-v">Після 1944-го — глухих нічних кроків біля тинів, облав МДБ і підозри за будь-який зв’язок із підпіллям, від якої в хатах миттєво гасили каганці.</p>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- Full-bleed Cinema Strip: Prokopyevsk 1947 & 1956 -->
+    <!-- Full-bleed Cinema Strip: Prokopyevsk 1947 & 1956 (with Living Archive Video) -->
     <div class="cinema-strip">
       <div class="container">
         <div class="clapper clapper--dark">
@@ -1757,14 +2176,53 @@
           </figure>
 
           <figure class="ed-figure">
-            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_pastvu_prokopyevsk_mine_1956.png" data-title="Вугільні терикони й товарні вагони, Прокоп’євськ (1956)" data-cap="Шахтне селище, вугільні терикони й залізнична гілка Прокоп’євська в 1950-х роках. PastVu cid=445131.">
-              <img src="./assets/c2_pastvu_prokopyevsk_mine_1956.png" alt="Терикони шахти та товарний потяг у Прокоп’євську, 1956 рік" style="aspect-ratio: 4 / 4.4;">
-            </button>
+            <div class="cinema-video-frame">
+              <video src="./media/c2_vid_prokopyevsk_1956.mp4" autoplay loop muted playsinline poster="./assets/c2_pastvu_prokopyevsk_mine_1956.png" aria-label="Живий архів: вугільні терикони та паровоз у Прокоп’євську, 1956 рік" style="aspect-ratio: 4 / 4.4;"></video>
+            </div>
             <figcaption class="ed-caption ed-caption--dark">
-              <span>Вугільні терикони й бараки Кузбасу</span>
-              <span class="cap-src">1956 · PastVu</span>
+              <span>Вугільні терикони й бараки Кузбасу · <button type="button" class="link-plain-btn" data-lightbox="./assets/c2_pastvu_prokopyevsk_mine_1956.png" data-title="Вугільні терикони й товарні вагони, Прокоп’євськ (1956)" data-cap="Шахтне селище, вугільні терикони й залізнична гілка Прокоп’євська в 1950-х роках. PastVu cid=445131.">оригінал фото</button></span>
+              <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>Живий архів · 1956</span>
             </figcaption>
           </figure>
+        </div>
+
+        <!-- Sensory Day-in-the-Life: Prokopyevsk 1947–1954 -->
+        <div class="sensory-panel sensory-panel--dark">
+          <div class="sensory-head">
+            <div>
+              <p class="chapter-subtag" style="color: var(--accent);">Один день на спецпоселенні · Кузбас, 1947–1954</p>
+              <h3 class="head-quiet" style="color: #ffffff; margin-bottom: 14px;">Чорний сніг, −40°C і підпис у комендатурі</h3>
+              <p style="font-family: var(--font-body); font-size: 15.5px; line-height: 1.6; color: rgba(255,255,255,0.84); margin: 0;">У Прокоп’євську сніг ніколи не був білим: уже за годину після хуртовини його вкривала чорна вугільна сажа. Для 55–60-річного прадіда Григорія ці сім зим виявилися смертельними, а 26-річний Омелян і 20-річна Анастасія витримали до грудня 1954-го.</p>
+            </div>
+            <figure class="ed-figure">
+              <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_kuzbass_taibinskaya_1951.jpg" data-title="Шахтарське селище Кузбасу, 1951 рік (шахта «Тайбінська»)" data-cap="Прокоп’євсько-Кисельовський вугільний басейн, 1951 рік: пильна вулиця, двоповерхові бараки, шахтарі після зміни. Той самий рік і басейн, де виживала родина Осиків. PastVu #2501928.">
+                <img src="./assets/c2_era_kuzbass_taibinskaya_1951.jpg" alt="Шахтарське селище Кузбасу та бараки у 1951 році" style="aspect-ratio: 16 / 10;">
+              </button>
+              <figcaption class="ed-caption ed-caption--dark">
+                <span>Шахтарське селище Кузбасу, 1951 — той самий рік і басейн</span>
+                <span class="cap-src">1951 · PastVu</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="sensory-grid">
+            <div class="sensory-cell">
+              <p class="sensory-k">Що бачили</p>
+              <p class="sensory-v">Довгі дерев’яні бараки, розділені простирадлами на «кутки», землянки біля териконів і чорні від вугільного пилу обличчя з білими очима.</p>
+            </div>
+            <div class="sensory-cell">
+              <p class="sensory-k">Чим пахло</p>
+              <p class="sensory-v">Їдким димом тліючих відвалів-«горільників», вогкою землею, мокрим брезентом, який на морозі −40°C ставав колом за дві хвилини, і махоркою.</p>
+            </div>
+            <div class="sensory-cell">
+              <p class="sensory-k">Що їли</p>
+              <p class="sensory-v">Баланда, мерзла картопля й жорсткий пайок: 800–1000 г хліба забійнику в шахті й лише 300–400 г старим та утриманцям.</p>
+            </div>
+            <div class="sensory-cell">
+              <p class="sensory-k">Чого боялись</p>
+              <p class="sensory-v">Щомісячної відмітки в спецкомендатурі (за Указом 1948 року втеча = 20 років каторги), обвалів у забої та антракозу — «чорних легень».</p>
+            </div>
+          </div>
         </div>
 
         <div class="cinema-quote-block">
@@ -1884,6 +2342,45 @@
         </figure>
       </div>
 
+      <!-- Sensory Day-in-the-Life: Chusovoy Ural 1941–1944 -->
+      <div class="sensory-panel">
+        <div class="sensory-head">
+          <div>
+            <p class="chapter-subtag">Один день біля домни · Урал, 1941–1944</p>
+            <h3 class="head-quiet" style="margin-bottom: 14px;">12 годин біля вогню, коли зовні уральська зима</h3>
+            <p style="font-family: var(--font-body); font-size: 15.5px; line-height: 1.6; margin: 0;">Чусовський завод у 1941–1945 роках був єдиним у СРСР виробником ферованадію для броні танків Т-34. Прадід Петро Мудрий прибув на цю станцію 14 серпня 1941-го — без вихідних, у бараках і на 12-годинних змінах, коли вдома на Буковині лишилися дружина Минодора й п’ятеро дітей.</p>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_chusovoy_station_1943.jpg" data-title="Залізничний вокзал м. Чусовой, 1943 рік" data-cap="Воєнний Чусовой 1943 року: дерев’яне різьблене крильце, санітарна «полуторка» ГАЗ-АА, медсестри й військовий комендант — станція, куди 14 серпня 1941-го прибув прадід Петро Мудрий. PastVu #812876.">
+              <img src="./assets/c2_era_chusovoy_station_1943.jpg" alt="Залізничний вокзал міста Чусовой у 1943 році" style="aspect-ratio: 16 / 10;">
+            </button>
+            <figcaption class="ed-caption">
+              <span>Вокзал Чусового, 1943 — станція прибуття прадіда Петра</span>
+              <span class="cap-src">1943 · PastVu</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="sensory-grid">
+          <div class="sensory-cell">
+            <p class="sensory-k">Що бачили</p>
+            <p class="sensory-v">Заграву розплавленого чавуну над чорним уральським небом, будівництво домни № 2-біс за рекордні 7 місяців і переповнені дерев’яні бараки.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чим пахло</p>
+            <p class="sensory-v">Сіркою, розпеченим металом, димом доменних печей і мазутом; у їдальні — запареною вівсянкою та сурогатним хлібом із макухою.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Що їли</p>
+            <p class="sensory-v">Життя за картками: 800–1000 г хліба в «гарячій сітці» і 600–800 г на будівництві, але в сувору зиму 1942–43 норми різали й пекли з домішками вівса.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чого боялись</p>
+            <p class="sensory-v">Запізнитися на зміну на 20 хвилин (трибунал), бути «західником» під підозрою — і роками не мати жодного листа з окупованої Буковини.</p>
+          </div>
+        </div>
+      </div>
+
       <!-- Beat 2: Toporivtsi & WWI 1914-1918 -->
       <div class="stepped-2col" style="margin-top: clamp(56px, 7vw, 96px); padding-top: 40px; border-top: 1.5px solid var(--ink);">
         <div>
@@ -1899,12 +2396,12 @@
 
       <div class="stagger-trio">
         <figure class="ed-figure">
-          <button type="button" class="ed-photo-btn" data-lightbox="./assets/m1_commons_toporoutz_kirche_15654089.jpg" data-title="Церква св. Іллі в Топорівцях, 28 вересня 1917 року" data-cap="Австрійський імператорський воєнний архів (ÖNB BildID 15654089). Топорівці — рідне село прадідів Корбута і Паличук.">
-            <img src="./assets/m1_commons_toporoutz_kirche_15654089.jpg" alt="Архівне фото 1917 року церкви в селі Топорівці" style="aspect-ratio: 4 / 3;">
-          </button>
+          <div class="cinema-video-frame cinema-video-frame--paper">
+            <video src="./media/c2_vid_toporoutz_1917.mp4" autoplay loop muted playsinline poster="./assets/m1_commons_toporoutz_kirche_15654089.jpg" aria-label="Живий архів: церква св. Іллі в Топорівцях, 28 вересня 1917 року" style="aspect-ratio: 4 / 3;"></video>
+          </div>
           <figcaption class="ed-caption">
-            <span>Топорівці, 28 вересня 1917 року</span>
-            <span class="cap-src">ÖNB · 1917</span>
+            <span>Топорівці, 28.09.1917 · <button type="button" class="link-plain-btn" data-lightbox="./assets/m1_commons_toporoutz_kirche_15654089.jpg" data-title="Церква св. Іллі в Топорівцях, 28 вересня 1917 року" data-cap="Австрійський імператорський воєнний архів (ÖNB BildID 15654089). Топорівці — рідне село прадідів Корбута і Паличук.">оригінал фото</button></span>
+            <span class="cap-src" style="font-weight:700; color:var(--ink);">Живий архів · 1917</span>
           </figcaption>
         </figure>
 
@@ -1927,6 +2424,132 @@
             <span class="cap-src">ÖNB · 1914–18</span>
           </figcaption>
         </figure>
+      </div>
+
+      <!-- Sensory Day-in-the-Life: Bukovina 1914–1944 -->
+      <div class="sensory-panel">
+        <div class="sensory-head">
+          <div>
+            <p class="chapter-subtag">Один день на Буковині · Шубранець і Топорівці, 1914–1944</p>
+            <h3 class="head-quiet" style="margin-bottom: 14px;">Три імперії на одній вулиці — і п’ятеро дітей на одних руках</h3>
+            <p style="font-family: var(--font-body); font-size: 15.5px; line-height: 1.6; margin: 0;">Твої прабабусі Минодора Пентелюк і Фрозина Паличук жодного разу не переїжджали — але за тридцять років прокидалися під прапором Австро-Угорщини, Королівства Румунії, СРСР, знову Румунії й знову СРСР. А на столі щовечора все одно мала парувати мамалига.</p>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_bukovina_dress_1900.jpg" data-title="Буковинська селянка (Чернівці, бл. 1900 р.)" data-cap="Традиційний святковий стрій Буковини: вишита домоткана сорочка, бісерна силянка на шиї, темна квітчаста хустка — покоління прабабусь Минодори Пентелюк і Фрозини Паличук. Ательє E. v. Schiller, Wikimedia Commons (PD).">
+              <img src="./assets/c2_era_bukovina_dress_1900.jpg" alt="Буковинська селянка у вишитій сорочці та силянці, Чернівці бл. 1900 року" style="aspect-ratio: 4 / 3.4; object-position: top;">
+            </button>
+            <figcaption class="ed-caption">
+              <span>Буковинський стрій, бл. 1900 — естетика покоління прабабусь</span>
+              <span class="cap-src">~1900 · Commons PD</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="sensory-grid">
+          <div class="sensory-cell">
+            <p class="sensory-k">Що бачили</p>
+            <p class="sensory-v">Білені вапном хати-мазанки з вишитими рушниками, тканими килимами-рядюнами й великою глиняною піччю, де взимку спали п’ятеро-шестеро дітей.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чим пахло</p>
+            <p class="sensory-v">Свіжозвареною кукурудзяною мамалигою, часниковим муждеєм і бринзою, димом фруктових дров — а в 1915 і 1944 роках пороховим гаром на підступах до Чернівців.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Що їли</p>
+            <p class="sensory-v">Густу мамалигу, яку різали ниткою замість хліба і їли з бринзою, сметаною чи шкварками; бараболю, пісний борщ, узвар; калачі й паски — на великі свята.</p>
+          </div>
+          <div class="sensory-cell">
+            <p class="sensory-k">Чого боялись</p>
+            <p class="sensory-v">Залишитися вдовою з п’ятьма-шістьма ротами на руках — між австрійським призовом 1914-го, румунською жандармерією й радянськими облавами 1941 і 1944 років.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SHOWSTOPPER · ART-RECONSTRUCTION GALLERY ================= -->
+  <section class="art-gallery-section" id="time-travel" aria-label="Арт-реконструкція: Руслан у кадрі епохи">
+    <div class="container">
+      <div class="clapper clapper--dark">
+        <span class="clapper-left">СПЕЦЕПІЗОД · ВІЗУАЛЬНИЙ ЕКСПЕРИМЕНТ <strong>АРТ-РЕКОНСТРУКЦІЯ · ТИ В ЇХНЬОМУ ВЗУТТІ</strong></span>
+        <span class="clapper-right">4 ЕПОХИ · 1915 — 1998</span>
+      </div>
+
+      <div class="stepped-2col">
+        <div>
+          <span class="art-disclaimer">Арт-реконструкція · Руслан у кадрі епохи</span>
+          <h2 class="head-bold" style="color: #ffffff;">А що, якби в тих роках у кадрі стояв <mark class="hl-lime">ти сам?</mark></h2>
+        </div>
+        <div class="story-copy" style="color: rgba(255,255,255,0.84);">
+          <p style="color: rgba(255,255,255,0.84);"><span class="lead-in">Чесна межа перед показом:</span> усі фото вище — суворі документальні архіви 1900–2016 років. А ці чотири кадри нижче — <strong>художня AI-реконструкція з твоїм реальним обличчям</strong>, створена спеціально для тебе, щоб відчути масштаб часу не головою, а очима.</p>
+          <p style="color: rgba(255,255,255,0.72);">Той самий погляд — тільки замість Варшави на тобі шинель 1915-го, уральська фуфайка 1941-го, овчинна вушанка 1947-го й нейлонова вітровка на Гравітоні 1998-го.</p>
+        </div>
+      </div>
+
+      <div class="art-grid">
+        <!-- Portrait 1: 1947 Did Omelian -->
+        <article class="art-card">
+          <div class="art-card-meta">
+            <span>Арт-реконструкція · Руслан у кадрі епохи</span>
+            <span class="art-card-era">1947</span>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_ai_ruslan_did_omelian_1947.jpg" data-title="Арт-реконструкція · Руслан у ролі 26-річного діда Омеляна (1947)" data-cap="Художня AI-реконструкція (не архівне фото): обличчя Руслана в образі 26-річного діда Омеляна Осики взимку 1947 року — важке вовняне пальто й овчинна вушанка перед сибірською зимою.">
+              <img src="./assets/c2_ai_ruslan_did_omelian_1947.jpg" alt="Арт-реконструкція: Руслан у ролі 26-річного діда Омеляна Осики взимку 1947 року">
+            </button>
+          </figure>
+          <h3 class="art-card-title">Дід Омелян, 26 років · Зима депортації</h3>
+          <p class="art-card-copy">Вовняне пальто з піднятим коміром і висока овчинна вушанка на тлі дерев’яної хати — саме в такому віці Омелян Осика поїхав у Прокоп’євськ.</p>
+          <p class="art-card-punch">«Той самий кам’яний погляд, тільки замість Варшави — мінус сорок і вушанка.»</p>
+        </article>
+
+        <!-- Portrait 2: 1941 Pradid Petro -->
+        <article class="art-card art-card--offset">
+          <div class="art-card-meta">
+            <span>Арт-реконструкція · Руслан у кадрі епохи</span>
+            <span class="art-card-era">1941</span>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_ai_ruslan_pradid_petro_1941.jpg" data-title="Арт-реконструкція · Руслан у ролі прадіда Петра Мудрого на Уралі (1941)" data-cap="Художня AI-реконструкція (не архівне фото): обличчя Руслана в образі прадіда Петра Мудрого у воєнній фуфайці з кіптявою біля домни Чусовського металургійного заводу, 1941.">
+              <img src="./assets/c2_ai_ruslan_pradid_petro_1941.jpg" alt="Арт-реконструкція: Руслан у ролі прадіда Петра Мудрого біля домни ЧМЗ у 1941 році">
+            </button>
+          </figure>
+          <h3 class="art-card-title">Прадід Петро Мудрий · Домна Чусовського заводу</h3>
+          <p class="art-card-copy">Воєнна стьобана фуфайка, кіптява на щоці й відблиск розпеченого чавуну за спиною — Урал, куди 14 серпня 1941 року прибув буковинець із Шубранця.</p>
+          <p class="art-card-punch">«12-годинна зміна біля домни — жодного фільтра, тільки вугільний пил і ферованадій.»</p>
+        </article>
+
+        <!-- Portrait 3: 1915 Bukovina -->
+        <article class="art-card">
+          <div class="art-card-meta">
+            <span>Арт-реконструкція · Руслан у кадрі епохи</span>
+            <span class="art-card-era">1915</span>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_ai_ruslan_bukovina_1915.jpg" data-title="Арт-реконструкція · Руслан як буковинський піхотинець 1915 року" data-cap="Художня AI-реконструкція (не архівне фото): обличчя Руслана в образі буковинського вояка цісарської армії 1915 року з Топорівців/Шубранця у кепі Feldmütze та суконному кітелі.">
+              <img src="./assets/c2_ai_ruslan_bukovina_1915.jpg" alt="Арт-реконструкція: Руслан у формі буковинського піхотинця 1915 року">
+            </button>
+          </figure>
+          <h3 class="art-card-title">Буковинський вояк · Топорівці та Шубранець</h3>
+          <p class="art-card-copy">Сепійний кабінетний портрет у суконному кітелі та кепі <em>Feldmütze</em> — саме в такій формі в 1915–1918 роках воювали Корбути, Мудрі й Пентелюки з віденських списків.</p>
+          <p class="art-card-punch">«Коли пращури бачили три імперії на одній вулиці — і в усіх трьох мали однакове незворушне обличчя.»</p>
+        </article>
+
+        <!-- Portrait 4: 1998 Graviton -->
+        <article class="art-card art-card--offset">
+          <div class="art-card-meta">
+            <span>Арт-реконструкція · Руслан у кадрі епохи</span>
+            <span class="art-card-era">1998</span>
+          </div>
+          <figure class="ed-figure">
+            <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_ai_ruslan_graviton_90s.jpg" data-title="Арт-реконструкція · Руслан на чернівецькому Гравітоні кінця 1990-х" data-cap="Художня AI-реконструкція (не архівне фото): обличчя Руслана на плівці Kodak Gold кінця 1990-х — вітровка 90-х, 9-поверхові панельки Гравітону й старий тролейбус Škoda на Руській.">
+              <img src="./assets/c2_ai_ruslan_graviton_90s.jpg" alt="Арт-реконструкція: Руслан на Гравітоні у Чернівцях кінця 1990-х років">
+            </button>
+          </figure>
+          <h3 class="art-card-title">Гравітон, кінець 90-х · Плівка Kodak Gold</h3>
+          <p class="art-card-copy">Нейлонова вітровка, тріснутий тротуар на Руській, дев’ятиповерхові панельки й синьо-кремова «Шкода» позаду — альтернативна хроніка рідного району.</p>
+          <p class="art-card-punch">«Коли ще не знав, що через 28 років розкопуватимеш сибірські архіви й уральські домни.»</p>
+        </article>
       </div>
     </div>
   </section>
@@ -2237,11 +2860,11 @@
       </div>
 
       <div class="vault-tabs" role="tablist" aria-label="Фільтр архівних доказів">
-        <button type="button" class="vault-tab is-active" data-vault-filter="all">Усі докази (19)</button>
+        <button type="button" class="vault-tab is-active" data-vault-filter="all">Усі докази (29)</button>
         <button type="button" class="vault-tab" data-vault-filter="graviton">Гравітон і Чернівці</button>
         <button type="button" class="vault-tab" data-vault-filter="galicia">Галичина і Сибір (1947)</button>
         <button type="button" class="vault-tab" data-vault-filter="ural">Урал і Друга світова (1941)</button>
-        <button type="button" class="vault-tab" data-vault-filter="ww1">Перша світова (1915–1918)</button>
+        <button type="button" class="vault-tab" data-vault-filter="ww1">Перша світова і Буковина</button>
       </div>
 
       <div class="vault-grid" id="vault-grid">
@@ -2453,6 +3076,116 @@
           <p class="vault-card-desc">У Шубранці жив повний тезка твого діда — Василь Петрович Мудрий, але 1917 року народження (діду Василю в 1944-му було лише 10 років). Тримаємо їх строго окремо.</p>
           <div class="vault-card-ref">«Нескорена Буковина» · контроль однофамільців</div>
         </article>
+
+        <!-- 20. Graviton Ruska 279 area -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2014</span><span class="vault-card-tag">Гравітон · Руська</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_ruska279_area_2.jpg" data-title="Зупинка «Гравітон» і панельки на вулиці Руській (2014)" data-cap="Вулиця Руська за ~260 м від будинку 279: зупинка транспорту й 9-поверхові панельки мікрорайону Гравітон. Wikimedia Commons (CC BY 3.0).">
+            <img src="./assets/c2_graviton_ruska279_area_2.jpg" alt="Зупинка Гравітон і панельки на вулиці Руській, 2014">
+          </button>
+          <h3 class="vault-card-title">Перша зупинка «Гравітон» на Руській (2014)</h3>
+          <p class="vault-card-desc">Реальний вигляд мікрорайону за кілька хвилин від вулиці Руської, 279.</p>
+          <div class="vault-card-ref">Wikimedia Commons · CC BY 3.0</div>
+        </article>
+
+        <!-- 21. Graviton panel view -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2010</span><span class="vault-card-tag">Гравітон · Двір</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_panel_view.jpg" data-title="9-поверхова панелька мікрорайону Гравітон (2010)" data-cap="Типова забудова верхньої Руської: панельний будинок, високовольтна опора й двір 2000-х. Wikimedia Commons (CC BY 3.0).">
+            <img src="./assets/c2_graviton_panel_view.jpg" alt="Дев’ятиповерхова панелька Гравітону, 2010">
+          </button>
+          <h3 class="vault-card-title">Дев’ятиповерхова панелька Гравітону (2010)</h3>
+          <p class="vault-card-desc">Характерний ландшафт спально-індустріальної околиці Чернівців.</p>
+          <div class="vault-card-ref">Wikimedia Commons · CC BY 3.0</div>
+        </article>
+
+        <!-- 22. Skoda 9Tr 2002 -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2002</span><span class="vault-card-tag">Тролейбус · Škoda</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_9tr_2002.jpg" data-title="Škoda 9Tr № 203 на маршруті № 2 (Чернівці, 2002)" data-cap="Синьо-білий тролейбус Škoda 9Tr на маршруті № 2 (Гравітон — Університет) у центрі Чернівців, серпень 2002 р.">
+            <img src="./assets/c2_graviton_skoda_9tr_2002.jpg" alt="Тролейбус Škoda 9Tr № 203, Чернівці 2002">
+          </button>
+          <h3 class="vault-card-title">Škoda 9Tr № 203 · маршрут № 2 (2002)</h3>
+          <p class="vault-card-desc">Прямий тролейбусний маршрут від Гравітону через Руську до університету.</p>
+          <div class="vault-card-ref">Wikimedia Commons · CC BY-SA 3.0</div>
+        </article>
+
+        <!-- 23. Skoda 9Tr Ruska -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2013</span><span class="vault-card-tag">Тролейбус · Škoda</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_9tr_ruska.jpg" data-title="Škoda 9Tr № 214 на вулиці Руській (2013)" data-cap="Жовто-бордова чеська Škoda 9Tr на підйомі вулиці Руської в Чернівцях.">
+            <img src="./assets/c2_graviton_skoda_9tr_ruska.jpg" alt="Тролейбус Škoda 9Tr № 214 на Руській">
+          </button>
+          <h3 class="vault-card-title">Škoda 9Tr № 214 на вулиці Руській (2013)</h3>
+          <p class="vault-card-desc">Легендарна високопідлогова «Шкода» з дверима-гармошками.</p>
+          <div class="vault-card-ref">Wikimedia Commons · Public Domain</div>
+        </article>
+
+        <!-- 24. Skoda 14Tr Ruska -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2013</span><span class="vault-card-tag">Тролейбус · Škoda</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_skoda_14tr_ruska.jpg" data-title="Škoda 14Tr № 226 на бруківці Руської (2013)" data-cap="Класичний Škoda 14Tr на бруківці вулиці Руської у Чернівцях.">
+            <img src="./assets/c2_graviton_skoda_14tr_ruska.jpg" alt="Тролейбус Škoda 14Tr № 226 на Руській">
+          </button>
+          <h3 class="vault-card-title">Škoda 14Tr № 226 на бруківці Руської (2013)</h3>
+          <p class="vault-card-desc">Щоденна дорога школяра й студента з Гравітону в австрійський центр.</p>
+          <div class="vault-card-ref">Wikimedia Commons · Public Domain</div>
+        </article>
+
+        <!-- 25. Malva Holovna 44 -->
+        <article class="vault-card" data-vault-cat="graviton">
+          <div class="vault-card-meta"><span>2016</span><span class="vault-card-tag">Чернівці · Мальва</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_graviton_malva_holovna44.jpg" data-title="Будинок на вул. Головній, 44 із вивіскою «Мальва» (2016)" data-cap="Світло-блакитна кам’яниця на Головній, 44: праворуч унизу над напівпідвалом — вивіска культової студентської «Мальви».">
+            <img src="./assets/c2_graviton_malva_holovna44.jpg" alt="Головна, 44 у Чернівцях із вивіскою Мальва">
+          </button>
+          <h3 class="vault-card-title">«Мальва», Головна, 44 — студентська легенда</h3>
+          <p class="vault-card-desc">Той самий напівпідвал із запеченими бутербродами в червоному томатному соусі.</p>
+          <div class="vault-card-ref">Wikimedia Commons · CC BY-SA 4.0</div>
+        </article>
+
+        <!-- 26. Zolochiv market 1934 -->
+        <article class="vault-card" data-vault-cat="galicia">
+          <div class="vault-card-meta"><span>1934</span><span class="vault-card-tag">Побут · Галичина</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_zolochiv_rynek_1934.jpg" data-title="Золочівський ринок, 1934 рік" data-cap="Галицький господар із в’язанками прядива на площі Ринок у Золочеві — ярмарковий центр для Малої Вільшанки та Андріївки. PastVu #746897.">
+            <img src="./assets/c2_era_zolochiv_rynek_1934.jpg" alt="Золочівський ринок 1934">
+          </button>
+          <h3 class="vault-card-title">Золочівський ринок — побут Золочівщини (1934)</h3>
+          <p class="vault-card-desc">Документальний кадр галицького ярмарку часів дитинства діда Омеляна.</p>
+          <div class="vault-card-ref">PastVu #746897 · 1934</div>
+        </article>
+
+        <!-- 27. Kuzbass Taibinskaya 1951 -->
+        <article class="vault-card" data-vault-cat="galicia">
+          <div class="vault-card-meta"><span>1951</span><span class="vault-card-tag">Побут · Кузбас</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_kuzbass_taibinskaya_1951.jpg" data-title="Шахтарське селище Кузбасу, 1951 рік" data-cap="Прокоп’євсько-Кисельовський вугільний басейн, селище шахти «Тайбінська», 1951 рік. PastVu #2501928.">
+            <img src="./assets/c2_era_kuzbass_taibinskaya_1951.jpg" alt="Шахтарське селище Кузбасу 1951">
+          </button>
+          <h3 class="vault-card-title">Шахтарське селище Кузбасу (1951)</h3>
+          <p class="vault-card-desc">Барачні вулиці й шахтарі басейну в той самий рік, коли там жила родина Осиків.</p>
+          <div class="vault-card-ref">PastVu #2501928 · 1951</div>
+        </article>
+
+        <!-- 28. Chusovoy station 1943 -->
+        <article class="vault-card" data-vault-cat="ural">
+          <div class="vault-card-meta"><span>1943</span><span class="vault-card-tag">Побут · Урал</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_chusovoy_station_1943.jpg" data-title="Залізничний вокзал м. Чусовой, 1943 рік" data-cap="Воєнний вокзал Чусового із санітарною «полуторкою» — станція прибуття прадіда Петра Мудрого 14.08.1941. PastVu #812876.">
+            <img src="./assets/c2_era_chusovoy_station_1943.jpg" alt="Вокзал Чусового 1943">
+          </button>
+          <h3 class="vault-card-title">Воєнний вокзал у Чусовому (1943)</h3>
+          <p class="vault-card-desc">Станція прибуття уральського ешелону прадіда Петра Мудрого.</p>
+          <div class="vault-card-ref">PastVu #812876 · 1943</div>
+        </article>
+
+        <!-- 29. Bukovina dress 1900 -->
+        <article class="vault-card" data-vault-cat="ww1">
+          <div class="vault-card-meta"><span>бл. 1900</span><span class="vault-card-tag">Побут · Буковина</span></div>
+          <button type="button" class="ed-photo-btn" data-lightbox="./assets/c2_era_bukovina_dress_1900.jpg" data-title="Буковинська селянка (Чернівці, бл. 1900 р.)" data-cap="Вишита домоткана сорочка, бісерна силянка й темна квітчаста хустка — традиційний стрій покоління прабабусь Минодори Пентелюк і Фрозини Паличук. Ательє E. v. Schiller, Wikimedia Commons (PD).">
+            <img src="./assets/c2_era_bukovina_dress_1900.jpg" alt="Буковинська селянка бл. 1900" style="object-position: top;">
+          </button>
+          <h3 class="vault-card-title">Буковинський святковий стрій (бл. 1900)</h3>
+          <p class="vault-card-desc">Етнографічний портрет епохи прабабусь із Шубранця й Топорівців.</p>
+          <div class="vault-card-ref">Wikimedia Commons · Public Domain (~1900)</div>
+        </article>
       </div>
 
       <!-- Collapsible full archival fund index -->
@@ -2503,7 +3236,7 @@
     <div class="container credits-inner">
       <div>
         <div class="credits-brand">MAIN CHARACTER · КОД ПОХОДЖЕННЯ <span class="end-mark" aria-hidden="true"></span></div>
-        <p class="credits-copy">Приватне документальне видання для Руслана Осики. Усі історичні факти спираються на первинні архівні справи, військові карти й автентичні фотографії 1914–1985 років; сімейні спогади чесно відділені від архівних витягів.</p>
+        <p class="credits-copy">Приватне документальне видання для Руслана Осики (v3.0). Усі історичні факти спираються на первинні архівні справи, військові карти й автентичні фотографії 1900–2016 років; сімейні спогади й блок художньої AI-реконструкції чесно відділені від архівних витягів.</p>
       </div>
       <div style="font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.6);">
         ЧЕРНІВЦІ · ЛЬВІВЩИНА · УРАЛ · КУЗБАС · 1892–1995
